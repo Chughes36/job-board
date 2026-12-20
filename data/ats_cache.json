@@ -19,9 +19,25 @@
   "greenhouse",
   "astranis"
  ],
+ "Axiom Space": [
+  "greenhouse",
+  "axiom"
+ ],
+ "BETA Technologies": [
+  "greenhouse",
+  "betatechnologiesinc"
+ ],
  "Boom Supersonic": [
   "ashby",
   "boom"
+ ],
+ "Castelion": [
+  "greenhouse",
+  "castelioncorporation"
+ ],
+ "Commonwealth Fusion Systems": [
+  "lever",
+  "cfsenergy"
  ],
  "Electra.aero": [
   "greenhouse",
@@ -55,6 +71,10 @@
   "greenhouse",
   "inversionspace"
  ],
+ "K2 Space": [
+  "greenhouse",
+  "k2spacecorporation"
+ ],
  "Mach Industries": [
   "greenhouse",
   "machindustries"
@@ -83,6 +103,10 @@
   "greenhouse",
   "relativity"
  ],
+ "Reliable Robotics": [
+  "lever",
+  "reliable"
+ ],
  "Rocket Lab": [
   "greenhouse",
   "rocketlab"
@@ -103,6 +127,10 @@
   "greenhouse",
   "spacex"
  ],
+ "Stoke Space": [
+  "greenhouse",
+  "stokespacetechnologies"
+ ],
  "True Anomaly": [
   "greenhouse",
   "trueanomalyinc"
@@ -118,6 +146,10 @@
  "Vast": [
   "greenhouse",
   "vast"
+ ],
+ "Venus Aerospace": [
+  "lever",
+  "venusaero"
  ],
  "Zipline": [
   "greenhouse",

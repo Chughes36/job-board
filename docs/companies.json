@@ -39,7 +39,8 @@
    "careers": "https://fireflyspace.com/careers/",
    "try": [
     "fireflyaerospace",
-    "firefly"
+    "firefly",
+    "fireflyspace"
    ]
   },
   {
@@ -48,7 +49,8 @@
    "careers": "https://www.stokespace.com/careers/",
    "try": [
     "stokespace",
-    "stoke"
+    "stoke",
+    "stokespacetechnologies"
    ]
   },
   {
@@ -66,7 +68,8 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.axiomspace.com/careers",
    "try": [
-    "axiomspace"
+    "axiomspace",
+    "axiom"
    ]
   },
   {
@@ -118,7 +121,9 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.k2space.com/careers",
    "try": [
-    "k2space"
+    "k2space",
+    "k2spacecorporation",
+    "k2-space"
    ]
   },
   {
@@ -143,7 +148,9 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.yorkspacesystems.com/careers/",
    "try": [
-    "yorkspacesystems"
+    "yorkspacesystems",
+    "york",
+    "yorkspace"
    ]
   },
   {
@@ -179,7 +186,9 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.astrobotic.com/careers/",
    "try": [
-    "astrobotic"
+    "astrobotic",
+    "astroboticcareers",
+    "astrobotictechnology"
    ]
   },
   {
@@ -188,7 +197,8 @@
    "careers": "https://voyagertechnologies.com/careers/",
    "try": [
     "voyagerspace",
-    "voyagertechnologies"
+    "voyagertechnologies",
+    "voyager"
    ]
   },
   {
@@ -213,7 +223,8 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.venusaero.com/careers",
    "try": [
-    "venusaerospace"
+    "venusaerospace",
+    "venusaero"
    ]
   },
   {
@@ -238,7 +249,9 @@
    "group": "Space: launch & spacecraft",
    "careers": "https://www.starfishspace.com/careers",
    "try": [
-    "starfishspace"
+    "starfishspace",
+    "starfishspaceinc",
+    "starfish"
    ]
   },
   {
@@ -365,7 +378,9 @@
    "group": "Defense tech, drones & autonomy",
    "careers": "https://www.castelion.com/careers",
    "try": [
-    "castelion"
+    "castelion",
+    "castelioncorp",
+    "castelioncorporation"
    ]
   },
   {
@@ -382,7 +397,8 @@
    "group": "Defense tech, drones & autonomy",
    "careers": "https://www.hadrian.co/careers",
    "try": [
-    "hadrian"
+    "hadrian",
+    "hadrianautomation"
    ]
   },
   {
@@ -426,7 +442,8 @@
    "group": "Defense tech, drones & autonomy",
    "careers": "https://reliable.co/careers",
    "try": [
-    "reliablerobotics"
+    "reliablerobotics",
+    "reliable"
    ]
   },
   {
@@ -444,7 +461,8 @@
    "careers": "https://www.firestormlabs.com/careers",
    "try": [
     "firestormlabs",
-    "firestorm"
+    "firestorm",
+    "firestorm-labs"
    ]
   },
   {
@@ -560,7 +578,8 @@
    "group": "Commercial aviation & engines",
    "careers": "https://www.jetzero.aero/careers",
    "try": [
-    "jetzero"
+    "jetzero",
+    "jetzeroinc"
    ]
   },
   {
@@ -568,7 +587,8 @@
    "group": "Commercial aviation & engines",
    "careers": "https://www.natilus.co/careers",
    "try": [
-    "natilus"
+    "natilus",
+    "natilusinc"
    ]
   },
   {
@@ -576,7 +596,8 @@
    "group": "Commercial aviation & engines",
    "careers": "https://www.radia.com/careers",
    "try": [
-    "radia"
+    "radia",
+    "radiainc"
    ]
   },
   {
@@ -594,7 +615,8 @@
    "careers": "https://www.jobyaviation.com/careers/",
    "try": [
     "jobyaviation",
-    "joby"
+    "joby",
+    "jobyaero"
    ]
   },
   {
@@ -613,7 +635,8 @@
    "careers": "https://wisk.aero/careers/",
    "try": [
     "wiskaero",
-    "wisk"
+    "wisk",
+    "wiskaerollc"
    ]
   },
   {
@@ -622,7 +645,9 @@
    "careers": "https://www.beta.team/careers/",
    "try": [
     "betatechnologies",
-    "beta"
+    "beta",
+    "betatechnologiesinc",
+    "betateam"
    ]
   },
   {
@@ -808,7 +833,8 @@
    "group": "Mechanical, energy & automotive",
    "careers": "https://rivian.com/careers",
    "try": [
-    "rivian"
+    "rivian",
+    "rivianautomotive"
    ]
   },
   {
@@ -852,7 +878,8 @@
    "careers": "https://cfs.energy/careers",
    "try": [
     "commonwealthfusionsystems",
-    "cfs"
+    "cfs",
+    "cfsenergy"
    ]
   },
   {
@@ -870,7 +897,8 @@
    "careers": "https://x-energy.com/careers",
    "try": [
     "xenergy",
-    "x-energy"
+    "x-energy",
+    "xenergyllc"
    ]
   },
   {
@@ -888,7 +916,8 @@
    "group": "Mechanical, energy & automotive",
    "careers": "https://www.appliedintuition.com/careers",
    "try": [
-    "appliedintuition"
+    "appliedintuition",
+    "appliedintuitioninc"
    ]
   },
   {
