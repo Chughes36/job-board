@@ -178,8 +178,15 @@ def get_json(url, data=None, timeout=25):
         body = json.dumps(data).encode()
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=body, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 3:
+                raise
+            wait = int(e.headers.get("Retry-After") or 0) or 5 * (attempt + 1)
+            time.sleep(min(wait, 30))
 
 
 def iso(value):
@@ -241,7 +248,7 @@ def lever(slug):
 BOARDS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever}
 
 WORKDAY_SEARCHES = ["intern", "co-op", "aerospace engineer", "mechanical engineer",
-                    "structural engineer", "propulsion engineer", "engineer entry level"]
+                    "entry level engineer"]
 
 
 def _workday_date(text):
@@ -263,7 +270,7 @@ def workday(spec):
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     seen = set()
     for q in WORKDAY_SEARCHES:
-        for offset in range(0, 200, 20):
+        for offset in range(0, 120, 20):
             d = get_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q})
             posts = d.get("jobPostings") or []
             for j in posts:
@@ -279,7 +286,7 @@ def workday(spec):
                 }
             if len(posts) < 20:
                 break
-            time.sleep(0.3)
+            time.sleep(1)
 
 
 SIMPLIFY = [
@@ -344,14 +351,22 @@ def main():
     status = {}
     raw = []  # (company, posting, source)
 
-    targets = [c for c in companies if c.get("try") or c.get("workday")]
+    def record(name, jobs, st, entry):
+        status[name] = st
+        if entry:
+            cache[name] = entry
+        raw.extend((name, j, "company site") for j in jobs)
+        print(f"{name:45s} {len(jobs):5d} postings  {st}", file=sys.stderr)
+
+    boards = [c for c in companies if c.get("try") and not c.get("workday")]
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for name, jobs, st, entry in pool.map(lambda c: fetch_company(c, cache), targets):
-            status[name] = st
-            if entry:
-                cache[name] = entry
-            raw += [(name, j, "company site") for j in jobs]
-            print(f"{name:45s} {len(jobs):5d} postings  {st}", file=sys.stderr)
+        for result in pool.map(lambda c: fetch_company(c, cache), boards):
+            record(*result)
+    # Workday sites rate-limit hard, so visit them one at a time
+    for c in companies:
+        if c.get("workday"):
+            record(*fetch_company(c, cache))
+            time.sleep(3)
 
     try:
         n = 0
