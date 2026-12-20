@@ -1,0 +1,999 @@
+{
+ "_help": "Each company needs a name, group and careers link. 'try' lists job-board names the daily script tests on Greenhouse, Ashby and Lever. 'workday' is host/site of a Workday careers site. Companies with neither are shown as links only.",
+ "companies": [
+  {
+   "name": "SpaceX",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.spacex.com/careers/",
+   "try": [
+    "spacex"
+   ]
+  },
+  {
+   "name": "Blue Origin",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.blueorigin.com/careers",
+   "workday": "blueorigin.wd5.myworkdayjobs.com/BlueOrigin"
+  },
+  {
+   "name": "Rocket Lab",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.rocketlabusa.com/careers/",
+   "try": [
+    "rocketlab",
+    "rocketlabusa"
+   ]
+  },
+  {
+   "name": "Relativity Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.relativityspace.com/careers",
+   "try": [
+    "relativity",
+    "relativityspace"
+   ]
+  },
+  {
+   "name": "Firefly Aerospace",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://fireflyspace.com/careers/",
+   "try": [
+    "fireflyaerospace",
+    "firefly"
+   ]
+  },
+  {
+   "name": "Stoke Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.stokespace.com/careers/",
+   "try": [
+    "stokespace",
+    "stoke"
+   ]
+  },
+  {
+   "name": "United Launch Alliance",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.ulalaunch.com/careers"
+  },
+  {
+   "name": "Sierra Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.sierraspace.com/careers/"
+  },
+  {
+   "name": "Axiom Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.axiomspace.com/careers",
+   "try": [
+    "axiomspace"
+   ]
+  },
+  {
+   "name": "Vast",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.vastspace.com/careers",
+   "try": [
+    "vast",
+    "vastspace"
+   ]
+  },
+  {
+   "name": "Varda Space Industries",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.varda.com/careers",
+   "try": [
+    "vardaspace",
+    "varda"
+   ]
+  },
+  {
+   "name": "Astranis",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.astranis.com/careers",
+   "try": [
+    "astranis"
+   ]
+  },
+  {
+   "name": "Impulse Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.impulsespace.com/careers",
+   "try": [
+    "impulsespace",
+    "impulse"
+   ]
+  },
+  {
+   "name": "True Anomaly",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.trueanomaly.space/careers",
+   "try": [
+    "trueanomaly",
+    "trueanomalyinc"
+   ]
+  },
+  {
+   "name": "K2 Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.k2space.com/careers",
+   "try": [
+    "k2space"
+   ]
+  },
+  {
+   "name": "Apex",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.apexspace.com/careers",
+   "try": [
+    "apex",
+    "apexspace"
+   ]
+  },
+  {
+   "name": "Muon Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.muonspace.com/careers",
+   "try": [
+    "muonspace"
+   ]
+  },
+  {
+   "name": "York Space Systems",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.yorkspacesystems.com/careers/",
+   "try": [
+    "yorkspacesystems"
+   ]
+  },
+  {
+   "name": "Intuitive Machines",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.intuitivemachines.com/careers"
+  },
+  {
+   "name": "Redwire",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://redwirespace.com/careers/"
+  },
+  {
+   "name": "Planet",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.planet.com/company/careers/",
+   "try": [
+    "planetlabs",
+    "planet"
+   ]
+  },
+  {
+   "name": "Ursa Major",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.ursamajor.com/careers",
+   "try": [
+    "ursamajortechnologies",
+    "ursamajor"
+   ]
+  },
+  {
+   "name": "Astrobotic",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.astrobotic.com/careers/",
+   "try": [
+    "astrobotic"
+   ]
+  },
+  {
+   "name": "Voyager Technologies",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://voyagertechnologies.com/careers/",
+   "try": [
+    "voyagerspace",
+    "voyagertechnologies"
+   ]
+  },
+  {
+   "name": "Northwood Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.northwoodspace.io/careers",
+   "try": [
+    "northwoodspace",
+    "northwood"
+   ]
+  },
+  {
+   "name": "Albedo",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://albedo.com/careers",
+   "try": [
+    "albedo"
+   ]
+  },
+  {
+   "name": "Venus Aerospace",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.venusaero.com/careers",
+   "try": [
+    "venusaerospace"
+   ]
+  },
+  {
+   "name": "Hermeus",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.hermeus.com/careers",
+   "try": [
+    "hermeus"
+   ]
+  },
+  {
+   "name": "Inversion Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.inversionspace.com/careers",
+   "try": [
+    "inversionspace",
+    "inversion"
+   ]
+  },
+  {
+   "name": "Starfish Space",
+   "group": "Space: launch & spacecraft",
+   "careers": "https://www.starfishspace.com/careers",
+   "try": [
+    "starfishspace"
+   ]
+  },
+  {
+   "name": "Lockheed Martin",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.lockheedmartinjobs.com/"
+  },
+  {
+   "name": "Boeing",
+   "group": "Defense & aerospace primes",
+   "careers": "https://jobs.boeing.com/",
+   "workday": "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"
+  },
+  {
+   "name": "Northrop Grumman",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.northropgrumman.com/careers",
+   "workday": "ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site"
+  },
+  {
+   "name": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.rtx.com/",
+   "workday": "globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway"
+  },
+  {
+   "name": "General Dynamics",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.gd.com/careers"
+  },
+  {
+   "name": "L3Harris",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.l3harris.com/"
+  },
+  {
+   "name": "BAE Systems",
+   "group": "Defense & aerospace primes",
+   "careers": "https://jobs.baesystems.com/global/en"
+  },
+  {
+   "name": "Leidos",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.leidos.com/",
+   "workday": "leidos.wd5.myworkdayjobs.com/External"
+  },
+  {
+   "name": "Textron (Bell, Textron Aviation, Textron Systems)",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.textron.com/careers"
+  },
+  {
+   "name": "Huntington Ingalls Industries",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.huntingtoningalls.com/"
+  },
+  {
+   "name": "Booz Allen Hamilton",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.boozallen.com/"
+  },
+  {
+   "name": "SAIC",
+   "group": "Defense & aerospace primes",
+   "careers": "https://jobs.saic.com/"
+  },
+  {
+   "name": "Amentum",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.amentum.com/careers/"
+  },
+  {
+   "name": "KBR",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.kbr.com/"
+  },
+  {
+   "name": "Kratos Defense",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.kratosdefense.com/careers"
+  },
+  {
+   "name": "Aerojet Rocketdyne (L3Harris)",
+   "group": "Defense & aerospace primes",
+   "careers": "https://careers.l3harris.com/"
+  },
+  {
+   "name": "Sikorsky (Lockheed Martin)",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.lockheedmartinjobs.com/sikorsky"
+  },
+  {
+   "name": "Bell Textron",
+   "group": "Defense & aerospace primes",
+   "careers": "https://www.bellflight.com/company/careers"
+  },
+  {
+   "name": "Anduril Industries",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.anduril.com/careers",
+   "try": [
+    "andurilindustries",
+    "anduril"
+   ]
+  },
+  {
+   "name": "Shield AI",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://shield.ai/careers/",
+   "try": [
+    "shieldai"
+   ]
+  },
+  {
+   "name": "Saronic",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.saronic.com/careers",
+   "try": [
+    "saronic"
+   ]
+  },
+  {
+   "name": "Castelion",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.castelion.com/careers",
+   "try": [
+    "castelion"
+   ]
+  },
+  {
+   "name": "Epirus",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.epirusinc.com/careers",
+   "try": [
+    "epirus",
+    "epirusinc"
+   ]
+  },
+  {
+   "name": "Hadrian",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.hadrian.co/careers",
+   "try": [
+    "hadrian"
+   ]
+  },
+  {
+   "name": "Skydio",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.skydio.com/careers",
+   "try": [
+    "skydio"
+   ]
+  },
+  {
+   "name": "Mach Industries",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.machindustries.com/careers",
+   "try": [
+    "machindustries",
+    "mach"
+   ]
+  },
+  {
+   "name": "AeroVironment",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.avinc.com/careers"
+  },
+  {
+   "name": "General Atomics Aeronautical",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.ga-careers.com/"
+  },
+  {
+   "name": "Zipline",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.flyzipline.com/careers",
+   "try": [
+    "flyzipline",
+    "zipline"
+   ]
+  },
+  {
+   "name": "Reliable Robotics",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://reliable.co/careers",
+   "try": [
+    "reliablerobotics"
+   ]
+  },
+  {
+   "name": "Merlin Labs",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://merlinlabs.com/careers",
+   "try": [
+    "merlinlabs",
+    "merlin"
+   ]
+  },
+  {
+   "name": "Firestorm Labs",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.firestormlabs.com/careers",
+   "try": [
+    "firestormlabs",
+    "firestorm"
+   ]
+  },
+  {
+   "name": "Neros",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.neros.tech/careers",
+   "try": [
+    "neros",
+    "nerostechnologies"
+   ]
+  },
+  {
+   "name": "Aurora Flight Sciences (Boeing)",
+   "group": "Defense tech, drones & autonomy",
+   "careers": "https://www.aurora.aero/careers/"
+  },
+  {
+   "name": "GE Aerospace",
+   "group": "Commercial aviation & engines",
+   "careers": "https://careers.geaerospace.com/"
+  },
+  {
+   "name": "Gulfstream",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.gulfstream.com/en/careers/"
+  },
+  {
+   "name": "Textron Aviation (Cessna, Beechcraft)",
+   "group": "Commercial aviation & engines",
+   "careers": "https://txtav.com/en/careers"
+  },
+  {
+   "name": "Piper Aircraft",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.piper.com/careers/"
+  },
+  {
+   "name": "Cirrus Aircraft",
+   "group": "Commercial aviation & engines",
+   "careers": "https://cirrusaircraft.com/careers/"
+  },
+  {
+   "name": "Embraer",
+   "group": "Commercial aviation & engines",
+   "careers": "https://embraer.com/global/en/careers"
+  },
+  {
+   "name": "Airbus (US)",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.airbus.com/en/careers"
+  },
+  {
+   "name": "Spirit AeroSystems",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.spiritaero.com/careers/"
+  },
+  {
+   "name": "Honeywell Aerospace",
+   "group": "Commercial aviation & engines",
+   "careers": "https://careers.honeywell.com/"
+  },
+  {
+   "name": "Rolls-Royce North America",
+   "group": "Commercial aviation & engines",
+   "careers": "https://careers.rolls-royce.com/united-states"
+  },
+  {
+   "name": "Safran (US)",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.safran-group.com/jobs"
+  },
+  {
+   "name": "Moog",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.moog.com/careers.html"
+  },
+  {
+   "name": "Parker Aerospace",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.parker.com/us/en/careers.html"
+  },
+  {
+   "name": "Woodward",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.woodward.com/careers/"
+  },
+  {
+   "name": "Eaton Aerospace",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.eaton.com/us/en-us/company/careers.html"
+  },
+  {
+   "name": "Hexcel",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.hexcel.com/Careers"
+  },
+  {
+   "name": "Howmet Aerospace",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.howmet.com/careers/"
+  },
+  {
+   "name": "Boom Supersonic",
+   "group": "Commercial aviation & engines",
+   "careers": "https://boomsupersonic.com/careers",
+   "try": [
+    "boomsupersonic",
+    "boom"
+   ]
+  },
+  {
+   "name": "JetZero",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.jetzero.aero/careers",
+   "try": [
+    "jetzero"
+   ]
+  },
+  {
+   "name": "Natilus",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.natilus.co/careers",
+   "try": [
+    "natilus"
+   ]
+  },
+  {
+   "name": "Radia",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.radia.com/careers",
+   "try": [
+    "radia"
+   ]
+  },
+  {
+   "name": "Electra.aero",
+   "group": "Commercial aviation & engines",
+   "careers": "https://www.electra.aero/careers",
+   "try": [
+    "electraaero",
+    "electra"
+   ]
+  },
+  {
+   "name": "Joby Aviation",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://www.jobyaviation.com/careers/",
+   "try": [
+    "jobyaviation",
+    "joby"
+   ]
+  },
+  {
+   "name": "Archer Aviation",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://archer.com/careers",
+   "try": [
+    "archer56",
+    "archeraviation",
+    "archer"
+   ]
+  },
+  {
+   "name": "Wisk Aero",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://wisk.aero/careers/",
+   "try": [
+    "wiskaero",
+    "wisk"
+   ]
+  },
+  {
+   "name": "BETA Technologies",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://www.beta.team/careers/",
+   "try": [
+    "betatechnologies",
+    "beta"
+   ]
+  },
+  {
+   "name": "Supernal",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://www.supernal.aero/careers/"
+  },
+  {
+   "name": "Overair",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://overair.com/careers/",
+   "try": [
+    "overair"
+   ]
+  },
+  {
+   "name": "Jaunt Air Mobility",
+   "group": "eVTOL & advanced air mobility",
+   "careers": "https://jauntairmobility.com/careers/"
+  },
+  {
+   "name": "NASA (all centers, via USAJobs)",
+   "group": "Government & national labs",
+   "careers": "https://www.nasa.gov/careers/"
+  },
+  {
+   "name": "NASA internships (OSTEM)",
+   "group": "Government & national labs",
+   "careers": "https://intern.nasa.gov/"
+  },
+  {
+   "name": "NASA Langley (Hampton, VA)",
+   "group": "Government & national labs",
+   "careers": "https://www.nasa.gov/langley/careers/"
+  },
+  {
+   "name": "NASA Jet Propulsion Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://www.jpl.nasa.gov/careers/"
+  },
+  {
+   "name": "Johns Hopkins APL",
+   "group": "Government & national labs",
+   "careers": "https://www.jhuapl.edu/careers"
+  },
+  {
+   "name": "MIT Lincoln Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://www.ll.mit.edu/careers"
+  },
+  {
+   "name": "The Aerospace Corporation",
+   "group": "Government & national labs",
+   "careers": "https://aerospace.org/careers"
+  },
+  {
+   "name": "MITRE",
+   "group": "Government & national labs",
+   "careers": "https://careers.mitre.org/"
+  },
+  {
+   "name": "Draper",
+   "group": "Government & national labs",
+   "careers": "https://www.draper.com/careers"
+  },
+  {
+   "name": "Sandia National Laboratories",
+   "group": "Government & national labs",
+   "careers": "https://www.sandia.gov/careers/"
+  },
+  {
+   "name": "Los Alamos National Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://www.lanl.gov/careers/"
+  },
+  {
+   "name": "Lawrence Livermore National Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://www.llnl.gov/join-our-team/careers"
+  },
+  {
+   "name": "Oak Ridge National Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://jobs.ornl.gov/"
+  },
+  {
+   "name": "National Renewable Energy Lab",
+   "group": "Government & national labs",
+   "careers": "https://www.nrel.gov/careers/"
+  },
+  {
+   "name": "Argonne National Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://www.anl.gov/careers"
+  },
+  {
+   "name": "Pacific Northwest National Lab",
+   "group": "Government & national labs",
+   "careers": "https://www.pnnl.gov/careers"
+  },
+  {
+   "name": "Idaho National Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://inl.gov/careers/"
+  },
+  {
+   "name": "Air Force Research Laboratory",
+   "group": "Government & national labs",
+   "careers": "https://afresearchlab.com/careers/"
+  },
+  {
+   "name": "Naval Research Laboratory (DC)",
+   "group": "Government & national labs",
+   "careers": "https://www.nrl.navy.mil/careers/"
+  },
+  {
+   "name": "NAVAIR",
+   "group": "Government & national labs",
+   "careers": "https://www.navair.navy.mil/careers"
+  },
+  {
+   "name": "Naval Surface Warfare Center (Dahlgren, Carderock)",
+   "group": "Government & national labs",
+   "careers": "https://www.navsea.navy.mil/Home/Warfare-Centers/Careers/"
+  },
+  {
+   "name": "Army DEVCOM",
+   "group": "Government & national labs",
+   "careers": "https://www.army.mil/devcom"
+  },
+  {
+   "name": "Federal Aviation Administration",
+   "group": "Government & national labs",
+   "careers": "https://www.faa.gov/jobs"
+  },
+  {
+   "name": "Southwest Research Institute",
+   "group": "Government & national labs",
+   "careers": "https://www.swri.org/careers"
+  },
+  {
+   "name": "Georgia Tech Research Institute",
+   "group": "Government & national labs",
+   "careers": "https://gtri.gatech.edu/careers"
+  },
+  {
+   "name": "Penn State Applied Research Lab",
+   "group": "Government & national labs",
+   "careers": "https://www.arl.psu.edu/careers/"
+  },
+  {
+   "name": "Virginia Tech jobs (research & lab positions)",
+   "group": "Government & national labs",
+   "careers": "https://careers.pageuptalent.com/vt/en/listing/"
+  },
+  {
+   "name": "Virginia Tech National Security Institute",
+   "group": "Government & national labs",
+   "careers": "https://nationalsecurity.vt.edu/"
+  },
+  {
+   "name": "National Institute of Aerospace (Hampton, VA)",
+   "group": "Government & national labs",
+   "careers": "https://nianet.org/careers/"
+  },
+  {
+   "name": "ORISE / DOD & DOE research internships",
+   "group": "Government & national labs",
+   "careers": "https://www.zintellect.com/"
+  },
+  {
+   "name": "NSF REU sites (summer research)",
+   "group": "Government & national labs",
+   "careers": "https://www.nsf.gov/crssprgm/reu/reu_search.jsp"
+  },
+  {
+   "name": "Tesla",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.tesla.com/careers"
+  },
+  {
+   "name": "Rivian",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://rivian.com/careers",
+   "try": [
+    "rivian"
+   ]
+  },
+  {
+   "name": "GE Vernova",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://careers.gevernova.com/"
+  },
+  {
+   "name": "Siemens Energy",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://jobs.siemens-energy.com/"
+  },
+  {
+   "name": "Caterpillar",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://careers.caterpillar.com/"
+  },
+  {
+   "name": "Cummins",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.cummins.com/careers"
+  },
+  {
+   "name": "John Deere",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.deere.com/en/our-company/careers/"
+  },
+  {
+   "name": "Ford",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.careers.ford.com/"
+  },
+  {
+   "name": "General Motors",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://search-careers.gm.com/"
+  },
+  {
+   "name": "Commonwealth Fusion Systems",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://cfs.energy/careers",
+   "try": [
+    "commonwealthfusionsystems",
+    "cfs"
+   ]
+  },
+  {
+   "name": "Helion Energy",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.helionenergy.com/careers/",
+   "try": [
+    "helionenergy",
+    "helion"
+   ]
+  },
+  {
+   "name": "X-energy (Rockville, MD)",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://x-energy.com/careers",
+   "try": [
+    "xenergy",
+    "x-energy"
+   ]
+  },
+  {
+   "name": "Newport News Shipbuilding",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://careers.huntingtoningalls.com/"
+  },
+  {
+   "name": "Electric Boat (General Dynamics)",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.gdeb.com/careers/"
+  },
+  {
+   "name": "Applied Intuition",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.appliedintuition.com/careers",
+   "try": [
+    "appliedintuition"
+   ]
+  },
+  {
+   "name": "Formlabs",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://formlabs.com/company/careers/",
+   "try": [
+    "formlabs"
+   ]
+  },
+  {
+   "name": "Boston Dynamics",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://bostondynamics.com/careers/",
+   "try": [
+    "bostondynamics"
+   ]
+  },
+  {
+   "name": "Figure AI",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.figure.ai/careers",
+   "try": [
+    "figureai",
+    "figure"
+   ]
+  },
+  {
+   "name": "Vertiv",
+   "group": "Mechanical, energy & automotive",
+   "careers": "https://www.vertiv.com/en-us/about/careers/"
+  }
+ ],
+ "searches": [
+  {
+   "name": "Simplify: hardware & engineering internships",
+   "url": "https://simplify.jobs/jobs?category=Mechanical%20Engineering%3BAerospace%20Engineering&experience=Internship"
+  },
+  {
+   "name": "LinkedIn: aerospace engineering intern (US, past week)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=aerospace%20engineering%20intern&location=United%20States&f_TPR=r604800"
+  },
+  {
+   "name": "LinkedIn: mechanical engineering intern (US, past week)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=mechanical%20engineering%20intern&location=United%20States&f_TPR=r604800"
+  },
+  {
+   "name": "LinkedIn: entry level aerospace engineer (US, past week)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=aerospace%20engineer&location=United%20States&f_E=2&f_TPR=r604800"
+  },
+  {
+   "name": "Indeed: aerospace engineering intern",
+   "url": "https://www.indeed.com/jobs?q=aerospace+engineering+intern&fromage=7"
+  },
+  {
+   "name": "Indeed: aerospace engineer, Northern Virginia",
+   "url": "https://www.indeed.com/jobs?q=aerospace+engineer&l=Fairfax%2C+VA&radius=50&fromage=7"
+  },
+  {
+   "name": "Handshake (Virginia Tech)",
+   "url": "https://vt.joinhandshake.com/"
+  },
+  {
+   "name": "USAJobs: student / Pathways engineering",
+   "url": "https://www.usajobs.gov/search/results/?k=engineer&hp=student"
+  },
+  {
+   "name": "USAJobs: aerospace engineering (0861)",
+   "url": "https://www.usajobs.gov/search/results/?j=0861"
+  },
+  {
+   "name": "USAJobs: mechanical engineering (0830)",
+   "url": "https://www.usajobs.gov/search/results/?j=0830"
+  },
+  {
+   "name": "ClearanceJobs: entry level engineering",
+   "url": "https://www.clearancejobs.com/jobs?keywords=engineer%20entry%20level"
+  },
+  {
+   "name": "AIAA Career Center",
+   "url": "https://careercenter.aiaa.org/"
+  },
+  {
+   "name": "SpaceCrew / space industry job board",
+   "url": "https://www.spacecrew.com/"
+  },
+  {
+   "name": "Space Talent",
+   "url": "https://www.spacetalent.org/"
+  },
+  {
+   "name": "Brooke Owens Fellowship (space internships)",
+   "url": "https://www.brookeowensfellowship.org/"
+  },
+  {
+   "name": "Patti Grace Smith Fellowship",
+   "url": "https://www.pgsfellowship.org/"
+  },
+  {
+   "name": "Matthew Isakowitz Fellowship (commercial space)",
+   "url": "https://www.isakowitzfellowship.org/"
+  },
+  {
+   "name": "Virginia Space Grant Consortium",
+   "url": "https://vsgc.odu.edu/"
+  }
+ ]
+}

@@ -1,0 +1,1623 @@
+{
+ "updated": "2026-12-20T19:29+00:00",
+ "count": 96,
+ "sources": {
+  "SpaceX": "failed: greenhouse/spacex: URLError; ashby/spacex: URLError; lever/spacex: URLError",
+  "Blue Origin": "failed: workday (URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)",
+  "Rocket Lab": "failed: greenhouse/rocketlab: URLError; ashby/rocketlab: URLError; lever/rocketlab: URLError; greenhouse/rocketlabusa: URLError; ashby/rocketlabusa: URLError; lever/rocketlabusa: URLError",
+  "Relativity Space": "failed: greenhouse/relativity: URLError; ashby/relativity: URLError; lever/relativity: URLError; greenhouse/relativityspace: URLError; ashby/relativityspace: URLError; lever/relativityspace: URLError",
+  "Firefly Aerospace": "failed: greenhouse/fireflyaerospace: URLError; ashby/fireflyaerospace: URLError; lever/fireflyaerospace: URLError; greenhouse/firefly: URLError; ashby/firefly: URLError; lever/firefly: URLError",
+  "Stoke Space": "failed: greenhouse/stokespace: URLError; ashby/stokespace: URLError; lever/stokespace: URLError; greenhouse/stoke: URLError; ashby/stoke: URLError; lever/stoke: URLError",
+  "Axiom Space": "failed: greenhouse/axiomspace: URLError; ashby/axiomspace: URLError; lever/axiomspace: URLError",
+  "Vast": "failed: greenhouse/vast: URLError; ashby/vast: URLError; lever/vast: URLError; greenhouse/vastspace: URLError; ashby/vastspace: URLError; lever/vastspace: URLError",
+  "Varda Space Industries": "failed: greenhouse/vardaspace: URLError; ashby/vardaspace: URLError; lever/vardaspace: URLError; greenhouse/varda: URLError; ashby/varda: URLError; lever/varda: URLError",
+  "Astranis": "failed: greenhouse/astranis: URLError; ashby/astranis: URLError; lever/astranis: URLError",
+  "Impulse Space": "failed: greenhouse/impulsespace: URLError; ashby/impulsespace: URLError; lever/impulsespace: URLError; greenhouse/impulse: URLError; ashby/impulse: URLError; lever/impulse: URLError",
+  "True Anomaly": "failed: greenhouse/trueanomaly: URLError; ashby/trueanomaly: URLError; lever/trueanomaly: URLError; greenhouse/trueanomalyinc: URLError; ashby/trueanomalyinc: URLError; lever/trueanomalyinc: URLError",
+  "K2 Space": "failed: greenhouse/k2space: URLError; ashby/k2space: URLError; lever/k2space: URLError",
+  "Apex": "failed: greenhouse/apex: URLError; ashby/apex: URLError; lever/apex: URLError; greenhouse/apexspace: URLError; ashby/apexspace: URLError; lever/apexspace: URLError",
+  "Muon Space": "failed: greenhouse/muonspace: URLError; ashby/muonspace: URLError; lever/muonspace: URLError",
+  "York Space Systems": "failed: greenhouse/yorkspacesystems: URLError; ashby/yorkspacesystems: URLError; lever/yorkspacesystems: URLError",
+  "Planet": "failed: greenhouse/planetlabs: URLError; ashby/planetlabs: URLError; lever/planetlabs: URLError; greenhouse/planet: URLError; ashby/planet: URLError; lever/planet: URLError",
+  "Ursa Major": "failed: greenhouse/ursamajortechnologies: URLError; ashby/ursamajortechnologies: URLError; lever/ursamajortechnologies: URLError; greenhouse/ursamajor: URLError; ashby/ursamajor: URLError; lever/ursamajor: URLError",
+  "Astrobotic": "failed: greenhouse/astrobotic: URLError; ashby/astrobotic: URLError; lever/astrobotic: URLError",
+  "Voyager Technologies": "failed: greenhouse/voyagerspace: URLError; ashby/voyagerspace: URLError; lever/voyagerspace: URLError; greenhouse/voyagertechnologies: URLError; ashby/voyagertechnologies: URLError; lever/voyagertechnologies: URLError",
+  "Northwood Space": "failed: greenhouse/northwoodspace: URLError; ashby/northwoodspace: URLError; lever/northwoodspace: URLError; greenhouse/northwood: URLError; ashby/northwood: URLError; lever/northwood: URLError",
+  "Albedo": "failed: greenhouse/albedo: URLError; ashby/albedo: URLError; lever/albedo: URLError",
+  "Venus Aerospace": "failed: greenhouse/venusaerospace: URLError; ashby/venusaerospace: URLError; lever/venusaerospace: URLError",
+  "Hermeus": "failed: greenhouse/hermeus: URLError; ashby/hermeus: URLError; lever/hermeus: URLError",
+  "Inversion Space": "failed: greenhouse/inversionspace: URLError; ashby/inversionspace: URLError; lever/inversionspace: URLError; greenhouse/inversion: URLError; ashby/inversion: URLError; lever/inversion: URLError",
+  "Starfish Space": "failed: greenhouse/starfishspace: URLError; ashby/starfishspace: URLError; lever/starfishspace: URLError",
+  "Boeing": "failed: workday (URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)",
+  "Northrop Grumman": "failed: workday (URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)",
+  "RTX (Raytheon, Pratt & Whitney, Collins)": "failed: workday (URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)",
+  "Leidos": "failed: workday (URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>)",
+  "Anduril Industries": "failed: greenhouse/andurilindustries: URLError; ashby/andurilindustries: URLError; lever/andurilindustries: URLError; greenhouse/anduril: URLError; ashby/anduril: URLError; lever/anduril: URLError",
+  "Shield AI": "failed: greenhouse/shieldai: URLError; ashby/shieldai: URLError; lever/shieldai: URLError",
+  "Saronic": "failed: greenhouse/saronic: URLError; ashby/saronic: URLError; lever/saronic: URLError",
+  "Castelion": "failed: greenhouse/castelion: URLError; ashby/castelion: URLError; lever/castelion: URLError",
+  "Epirus": "failed: greenhouse/epirus: URLError; ashby/epirus: URLError; lever/epirus: URLError; greenhouse/epirusinc: URLError; ashby/epirusinc: URLError; lever/epirusinc: URLError",
+  "Hadrian": "failed: greenhouse/hadrian: URLError; ashby/hadrian: URLError; lever/hadrian: URLError",
+  "Skydio": "failed: greenhouse/skydio: URLError; ashby/skydio: URLError; lever/skydio: URLError",
+  "Mach Industries": "failed: greenhouse/machindustries: URLError; ashby/machindustries: URLError; lever/machindustries: URLError; greenhouse/mach: URLError; ashby/mach: URLError; lever/mach: URLError",
+  "Zipline": "failed: greenhouse/flyzipline: URLError; ashby/flyzipline: URLError; lever/flyzipline: URLError; greenhouse/zipline: URLError; ashby/zipline: URLError; lever/zipline: URLError",
+  "Reliable Robotics": "failed: greenhouse/reliablerobotics: URLError; ashby/reliablerobotics: URLError; lever/reliablerobotics: URLError",
+  "Merlin Labs": "failed: greenhouse/merlinlabs: URLError; ashby/merlinlabs: URLError; lever/merlinlabs: URLError; greenhouse/merlin: URLError; ashby/merlin: URLError; lever/merlin: URLError",
+  "Firestorm Labs": "failed: greenhouse/firestormlabs: URLError; ashby/firestormlabs: URLError; lever/firestormlabs: URLError; greenhouse/firestorm: URLError; ashby/firestorm: URLError; lever/firestorm: URLError",
+  "Neros": "failed: greenhouse/neros: URLError; ashby/neros: URLError; lever/neros: URLError; greenhouse/nerostechnologies: URLError; ashby/nerostechnologies: URLError; lever/nerostechnologies: URLError",
+  "Boom Supersonic": "failed: greenhouse/boomsupersonic: URLError; ashby/boomsupersonic: URLError; lever/boomsupersonic: URLError; greenhouse/boom: URLError; ashby/boom: URLError; lever/boom: URLError",
+  "JetZero": "failed: greenhouse/jetzero: URLError; ashby/jetzero: URLError; lever/jetzero: URLError",
+  "Natilus": "failed: greenhouse/natilus: URLError; ashby/natilus: URLError; lever/natilus: URLError",
+  "Radia": "failed: greenhouse/radia: URLError; ashby/radia: URLError; lever/radia: URLError",
+  "Electra.aero": "failed: greenhouse/electraaero: URLError; ashby/electraaero: URLError; lever/electraaero: URLError; greenhouse/electra: URLError; ashby/electra: URLError; lever/electra: URLError",
+  "Joby Aviation": "failed: greenhouse/jobyaviation: URLError; ashby/jobyaviation: URLError; lever/jobyaviation: URLError; greenhouse/joby: URLError; ashby/joby: URLError; lever/joby: URLError",
+  "Archer Aviation": "failed: greenhouse/archer56: URLError; ashby/archer56: URLError; lever/archer56: URLError; greenhouse/archeraviation: URLError; ashby/archeraviation: URLError; lever/archeraviation: URLError; greenhouse/archer: URLError; ashby/archer: URLError; lever/archer: URLError",
+  "Wisk Aero": "failed: greenhouse/wiskaero: URLError; ashby/wiskaero: URLError; lever/wiskaero: URLError; greenhouse/wisk: URLError; ashby/wisk: URLError; lever/wisk: URLError",
+  "BETA Technologies": "failed: greenhouse/betatechnologies: URLError; ashby/betatechnologies: URLError; lever/betatechnologies: URLError; greenhouse/beta: URLError; ashby/beta: URLError; lever/beta: URLError",
+  "Overair": "failed: greenhouse/overair: URLError; ashby/overair: URLError; lever/overair: URLError",
+  "Rivian": "failed: greenhouse/rivian: URLError; ashby/rivian: URLError; lever/rivian: URLError",
+  "Commonwealth Fusion Systems": "failed: greenhouse/commonwealthfusionsystems: URLError; ashby/commonwealthfusionsystems: URLError; lever/commonwealthfusionsystems: URLError; greenhouse/cfs: URLError; ashby/cfs: URLError; lever/cfs: URLError",
+  "Helion Energy": "failed: greenhouse/helionenergy: URLError; ashby/helionenergy: URLError; lever/helionenergy: URLError; greenhouse/helion: URLError; ashby/helion: URLError; lever/helion: URLError",
+  "X-energy (Rockville, MD)": "failed: greenhouse/xenergy: URLError; ashby/xenergy: URLError; lever/xenergy: URLError; greenhouse/x-energy: URLError; ashby/x-energy: URLError; lever/x-energy: URLError",
+  "Applied Intuition": "failed: greenhouse/appliedintuition: URLError; ashby/appliedintuition: URLError; lever/appliedintuition: URLError",
+  "Formlabs": "failed: greenhouse/formlabs: URLError; ashby/formlabs: URLError; lever/formlabs: URLError",
+  "Boston Dynamics": "failed: greenhouse/bostondynamics: URLError; ashby/bostondynamics: URLError; lever/bostondynamics: URLError",
+  "Figure AI": "failed: greenhouse/figureai: URLError; ashby/figureai: URLError; lever/figureai: URLError; greenhouse/figure: URLError; ashby/figure: URLError; lever/figure: URLError",
+  "SimplifyJobs lists": "ok: 5571 active postings"
+ },
+ "jobs": [
+  {
+   "title": "Associate/Entry Level Design, Analysis and Test Engineer",
+   "company": "Boeing",
+   "location": "St Charles, MO; Berkeley, MO; Mascoutah, IL; Hazelwood, MO",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "S&A Mechanical Intern",
+   "company": "Synopsys",
+   "location": "Canonsburg, PA",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20122",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Performance Engineering Summer Associate Intern",
+   "company": "Apex Clean Energy",
+   "location": "Charlottesville, VA",
+   "url": "https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Contested Environment Integration & Test Intern",
+   "company": "Draper",
+   "location": "Cambridge, MA",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Engineer Intern",
+   "company": "Extant Aerospace",
+   "location": "Melbourne, FL",
+   "url": "https://extantaero.bamboohr.com/careers/206/",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test and Validation Engineer 1 - 2nd Shift",
+   "company": "RTX",
+   "location": "Andover, MA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Test-and-Validation-Engineer-I---2nd-Shift_01895254",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Undergraduate Research Assistant Intern",
+   "company": "Pennsylvania State University",
+   "location": "University Park, State College, PA",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Engineering Applications Developer Intern",
+   "company": "Airbus",
+   "location": "Wichita, KS",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Innovation Engineer - Multiple Teams",
+   "company": "Carnegie Mellon University",
+   "location": "Pittsburgh, PA",
+   "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Innovation-Engineer---Institute-for-Computer-Aided-Reasoning-in-Mathematics--ICARM----Office-of-the-Vice-President-for-Research_2025453",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Product Engineer Intern - Applications Engineering",
+   "company": "Tesla",
+   "location": "Fremont, CA",
+   "url": "https://www.tesla.com/careers/search/job/292724",
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Hardware Integration Engineer",
+   "company": "Stoke Space",
+   "location": "Kent, WA",
+   "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6290489004",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Associate Manufacturing Engineer",
+   "company": "Hunter Douglas",
+   "location": "Broomfield, CO",
+   "url": "https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Systems Engineer Intern",
+   "company": "General Dynamics Mission Systems",
+   "location": "Dedham, MA",
+   "url": "https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
+   "company": "Waymo",
+   "location": "Mountain View, CA",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Undersea Systems Engineer",
+   "company": "General Dynamics Mission Systems",
+   "location": "Pittsfield, MA",
+   "url": "https://careers-gdms.icims.com/jobs/87148/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineer",
+   "company": "General Dynamics Mission Systems",
+   "location": "Pittsfield, MA",
+   "url": "https://careers-gdms.icims.com/jobs/89623/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+   "company": "General Motors",
+   "location": "Warren, MI",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Engineer Intern",
+   "company": "International",
+   "location": "Lisle, IL",
+   "url": "https://careers.international.com/jobs/62132?icims=1&lang=en-us",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Automation Engineering Intern",
+   "company": "General Dynamics Mission Systems",
+   "location": "Scottsdale, AZ",
+   "url": "https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Component Engineer",
+   "company": "Moog",
+   "location": "Phoenix, AZ",
+   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Phoenix-AZ/Component-Engineer_R-26-21753",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Architecture Engineer Intern - LV Architecture",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291573",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Product Support Engineer Intern - Service Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/292388",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Integration & Test Intern",
+   "company": "Draper",
+   "location": "Cambridge, MA",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Associate Integration & Test Engineer",
+   "company": "L3Harris Technologies",
+   "location": "Wilmington, MA",
+   "url": "https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "R&D Reliability/Test Engineer \u2013 Entry Level",
+   "company": "Formlabs",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Research",
+   "entry": true,
+   "disciplines": [
+    "Research",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Research Transfer and Operations",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/292179",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Tactile Sensing",
+   "company": "Toyota Research Institute",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Hardware Validation Engineer Intern - Optimus",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291556",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Engineer Intern - Vehicle Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA; Fremont, CA; California",
+   "url": "https://www.tesla.com/careers/search/job/291555",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Engineer Intern",
+   "company": "General Dynamics Mission Systems",
+   "location": "Scottsdale, AZ",
+   "url": "https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "CAE Engineer Intern - Drive Systems",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291767",
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Research Scientist Intern - Human-Scale Mobility",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Mobile Manipulation",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
+   "company": "University Corporation for Atmospheric Research",
+   "location": "Boulder, CO",
+   "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Mission Modeling Analyst New Grad",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "location": "Laurel, MD",
+   "url": "https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Audio DSP Engineer Intern",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/291227",
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "location": "Laurel, MD",
+   "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us",
+   "posted": "2026-11-24",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Specialist, Integration/Test Engineering Intern",
+   "company": "L3Harris Technologies",
+   "location": "Greenville, TX",
+   "url": "https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors",
+   "posted": "2026-11-23",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Engineering Intern",
+   "company": "Lawrence Livermore National Laboratory (LLNL)",
+   "location": "Livermore, CA",
+   "url": "https://jobs.smartrecruiters.com/LLNL/3743990016986011",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Hardware Engineer 1",
+   "company": "Honeywell Aerospace",
+   "location": "Clearwater, FL",
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/126722",
+   "posted": "2026-11-20",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Associate, Integration and Test Engineering",
+   "company": "L3Harris Technologies",
+   "location": "Wilmington, MA",
+   "url": "https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1446383600/?ats=successfactors",
+   "posted": "2026-11-18",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Engineer Intern",
+   "company": "Canyon AeroConnect",
+   "location": "Prescott, AZ",
+   "url": "https://canyonaeroconnect.bamboohr.com/careers/166/",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineer Intern",
+   "company": "General Dynamics Mission Systems",
+   "location": "Pittsfield, MA",
+   "url": "https://careers-gdms.icims.com/jobs/80617/job?mobile=true&needsRedirect=false",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Research Intern",
+   "company": "Basis Research Institute",
+   "location": "Cambridge, MA; NYC",
+   "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Agentic Robotics",
+   "company": "Toyota Research Institute",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Associate Systems Integration and Test Engineering",
+   "company": "L3Harris Technologies",
+   "location": "Waco, TX",
+   "url": "https://jobs.l3harris.com/job/Waco-Associate,-Systems-Integration-&-Test-Engineering-TX-76705/1451380100/?ats=successfactors",
+   "posted": "2026-11-17",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - World Models - Multimodal Sensing",
+   "company": "Toyota Research Institute",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3/apply",
+   "posted": "2026-11-16",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Research Intern - Continual Adaptation for Robotics",
+   "company": "Toyota Research Institute",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Hardware Test Engineer Intern",
+   "company": "Reliable Robotics",
+   "location": "Mountain View, CA",
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineer",
+   "company": "Cummins",
+   "location": "Seymour, IN",
+   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440211",
+   "posted": "2026-11-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Component Engineer Co-op",
+   "company": "Shield AI",
+   "location": "Seattle, WA",
+   "url": "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true",
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Future Product Innovation Research Intern - Human Computer Interaction",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7/apply",
+   "posted": "2026-11-11",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Engineer/Analyst New Grad - ISRT and BMC2 Applications",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "location": "Laurel, MD",
+   "url": "https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us",
+   "posted": "2026-11-10",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Teleoperation and Spatial Computing",
+   "company": "Toyota Research Institute",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871/apply",
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineering Intern",
+   "company": "Skydio",
+   "location": "San Mateo, CA",
+   "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application?embed=true",
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Manufacturing Engineering Test Intern",
+   "company": "Enovation Controls",
+   "location": "Tulsa, OK",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371",
+   "posted": "2026-11-06",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Research Professional",
+   "company": "University of Chicago",
+   "location": "Chicago, IL",
+   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35802",
+   "posted": "2026-11-06",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Product Engineering Student Intern - Product Engineering",
+   "company": "John Deere",
+   "location": "Urbandale, IA",
+   "url": "https://johndeere.eightfold.ai/careers/job/137483675893",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Research Intern - Manipulation",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd/apply",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineering Co-op",
+   "company": "RTX",
+   "location": "Richardson, TX",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216",
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Engineer",
+   "company": "AeroVironment",
+   "location": "Albuquerque, NM",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Test-Engineer---Multiple-Levels_9293",
+   "posted": "2026-11-03",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Associate Systems Engineering",
+   "company": "L3Harris Technologies",
+   "location": "Forest, VA",
+   "url": "https://jobs.l3harris.com/job/Forest-Associate,-Systems-Engineering-VA-24551/1418444300/?ats=successfactors",
+   "posted": "2026-11-03",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "LabVIEW Research Support Assistant Intern",
+   "company": "Auburn University",
+   "location": "Auburn, AL",
+   "url": "https://jobs.auburn.edu/jobs/10846?icims=1&lang=en-us",
+   "posted": "2026-11-02",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Enabling Mission Capability at Scale Intern",
+   "company": "Carnegie Mellon University",
+   "location": "Pittsburgh, PA",
+   "url": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1",
+   "posted": "2026-10-30",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Materials Research and Development Engineer",
+   "company": "Pennsylvania State University",
+   "location": "State College, PA",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Materials-Research-and-Development-Engineer_REQ_0000083663-2",
+   "posted": "2026-10-30",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56/apply",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - Human-Machine Interaction Research",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8/apply",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Human Interactive Driving Research Intern - World Models",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/828d98d0-f914-404f-b537-5d05236128bb/apply",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Human Interactive Driving Intern - Platform Research Systems Integration",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3/apply",
+   "posted": "2026-10-29",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Research and Development Engineer Intern",
+   "company": "Pennsylvania State University",
+   "location": "State College, PA",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000083854-1",
+   "posted": "2026-10-28",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Design and Verification Engineer Intern",
+   "company": "Booz Allen",
+   "location": "Beavercreek, OH",
+   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
+   "posted": "2026-10-28",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineering Co-op",
+   "company": "RTX",
+   "location": "St. Petersburg, FL",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Systems-Engineering-Co-op_01884435",
+   "posted": "2026-10-27",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Test Engineer Intern - Space Technologies",
+   "company": "AeroVironment",
+   "location": "Albuquerque, NM",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Test-Engineering-Intern---Space-Technologies_9253",
+   "posted": "2026-10-27",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Technical Student Assistant Intern - OPEnS Lab",
+   "company": "Oregon State University",
+   "location": "Corvallis, OR",
+   "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Technical-Student-Assistant---OPEnS-Lab_JR0001736",
+   "posted": "2026-10-27",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Robotics Intern - World Foundation Models",
+   "company": "Toyota Research Institute",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply",
+   "posted": "2026-10-26",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineer 1 - Datalinks",
+   "company": "RTX",
+   "location": "Cedar Rapids, IA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineer-I---Datalinks---Onsite_01881112",
+   "posted": "2026-10-26",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Entry Level Systems Test Engineer",
+   "company": "General Dynamics Mission Systems",
+   "location": "Scottsdale, AZ",
+   "url": "https://careers-gdms.icims.com/jobs/75785/job?mobile=true&needsRedirect=false",
+   "posted": "2026-10-26",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Electromechanical Design Engineering Intern - Summer 2027",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "location": "Palo Alto, CA; Irvine, CA",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true",
+   "posted": "2026-10-23",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Chemical Engineering Visiting Scholar Intern",
+   "company": "Louisiana State University",
+   "location": "Louisiana",
+   "url": "https://lsu.wd1.myworkdayjobs.com/lsuwaiver/job/2221-Patrick-F-Taylor-Hall/Visiting-Scholar--Chemical-Engineering_R00121585",
+   "posted": "2026-10-19",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "R&D Engineer Intern",
+   "company": "Pennsylvania State University",
+   "location": "University Park, State College, PA",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000082444-1",
+   "posted": "2026-10-16",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "R&D Engineer Intern",
+   "company": "Pennsylvania State University",
+   "location": "Key West, FL",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Key-West-FL/R-D-Engineer-Intern_REQ_0000083331",
+   "posted": "2026-10-15",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Hardware Systems Integration Intern",
+   "company": "Formlabs",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
+   "posted": "2026-10-14",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Summer Intern - Hardware Test - Mechanical Engineering",
+   "company": "Shield AI",
+   "location": "Seattle, WA",
+   "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application?embed=true",
+   "posted": "2026-10-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Entry Level Design and Analysis Engineer - Support Equipt Design, Elect",
+   "company": "Boeing",
+   "location": "St Charles, MO",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227",
+   "posted": "2026-10-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Graduate - Engineer/Analyst for ISRT and BMC2 Applications",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "location": "Laurel, MD",
+   "url": "https://careers.jhuapl.edu/jobs/59529?icims=1",
+   "posted": "2026-10-13",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Systems Engineer Co-op",
+   "company": "RTX",
+   "location": "Cedar Rapids, IA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/XMLNAME-2027-Co-op-Spring-Summer-Systems-Engineer---Onsite_01871432",
+   "posted": "2026-10-12",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Automation Team Student Engineer Intern",
+   "company": "Auburn University",
+   "location": "Auburn, AL",
+   "url": "https://jobs.auburn.edu/jobs/10594?icims=1&lang=en-us",
+   "posted": "2026-10-08",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Microsystems Integration Intern",
+   "company": "Draper",
+   "location": "Cambridge, MA",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Microsystems-Integration-Intern_JR003002-1",
+   "posted": "2026-10-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Avionics Hardware & Test Engineer Intern",
+   "company": "Skyband Systems",
+   "location": "Kirkland, WA",
+   "url": "https://jobs.ashbyhq.com/skyband%20systems/74d42f88-5265-4879-9c6d-61f532e89b20/application?embed=true",
+   "posted": "2026-10-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": false
+  },
+  {
+   "title": "Systems Engineer 1 - Integration & Test",
+   "company": "RTX",
+   "location": "Tewksbury, MA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I---Integration---Test--Onsite_01880788",
+   "posted": "2026-10-07",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Radiation Effects Associate Engineer",
+   "company": "Astranis",
+   "location": "SF",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704282006",
+   "posted": "2026-10-01",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Avionics Engineering Intern",
+   "company": "Varda Space",
+   "location": "El Segundo, CA",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
+   "posted": "2026-10-01",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Integration and Test Engineer Intern",
+   "company": "General Dynamics Mission Systems",
+   "location": "Canonsburg, PA",
+   "url": "https://careers-gdms.icims.com/jobs/75271/job?mobile=true&needsRedirect=false",
+   "posted": "2026-10-01",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Display Systems Engineering Co-op",
+   "company": "RTX",
+   "location": "Cedar Rapids, IA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917",
+   "posted": "2026-09-29",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Reliability Test Engineer Intern - Energy Engineering",
+   "company": "Tesla",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/284278",
+   "posted": "2026-09-22",
+   "first_seen": "2026-12-20",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true
+  }
+ ]
+}
