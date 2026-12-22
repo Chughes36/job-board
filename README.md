@@ -9,6 +9,10 @@ A personal job board for aerospace and mechanical engineering internships, entry
 - **Job boards & fellowships**: saved LinkedIn, Indeed, USAJobs and Handshake searches, plus space fellowships.
 - **My applications**: everything you marked as applied, with a status and notes, downloadable as a spreadsheet. This is saved in your browser, so use the same browser each time.
 
+## Cover letters
+
+Each posting has a **Cover letter** button. The first time, it asks you to load your cover letter file. Your letters are saved in your own browser only. They are never uploaded and are not in this repository. The button picks the Aerospace, Mechanical or Research version, fills in the company, the position and a line about what the company works on, and lets you edit before downloading a Word file. The company descriptions live in `docs/company_focus.json`.
+
 ## Where the postings come from
 
 - Company job boards hosted on Greenhouse, Ashby and Lever (SpaceX, Anduril, Joby, Relativity and many startups)
