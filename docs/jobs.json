@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:19+00:00",
+ "updated": "2026-12-22T21:29+00:00",
  "count": 404,
  "sources": {
   "SpaceX": "ok: greenhouse/spacex",
@@ -583,10 +583,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "Manufacturing & composites"
    ],
-   "fit": 7
+   "fit": 4
   },
   {
    "title": "Security Engineer (Identity and Access Management)",
@@ -1063,10 +1062,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "Manufacturing & composites"
    ],
-   "fit": 7
+   "fit": 4
   },
   {
    "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
@@ -1719,10 +1717,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
@@ -2076,10 +2072,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "CFD & analysis"
    ],
-   "fit": 7
+   "fit": 4
   },
   {
    "title": "Carrier Relations Engineer",
@@ -2135,10 +2130,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Millwright (Gas/Steam Turbines), Mobile Construction",
@@ -2264,8 +2257,8 @@
   {
    "title": "System Safety Engineer",
    "company": "Anduril Industries",
-   "location": "Bellevue, Washington, United States; Costa Mesa, California, United States; Quincy, Massachusetts, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
+   "location": "Mountain View, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
    "posted": "2026-12-15",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2300,8 +2293,8 @@
   {
    "title": "System Safety Engineer",
    "company": "Anduril Industries",
-   "location": "Mountain View, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
+   "location": "Bellevue, Washington, United States; Costa Mesa, California, United States; Quincy, Massachusetts, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
    "posted": "2026-12-15",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2427,10 +2420,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Avionics Engineer (Manufacturing & Test)",
@@ -2599,10 +2590,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Test engineering",
-    "Hydrodynamics & naval"
+    "Test engineering"
    ],
-   "fit": 9
+   "fit": 6
   },
   {
    "title": "Development Test Engineer",
@@ -2941,10 +2931,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "DSP Engineer (Starshield)",
@@ -3017,10 +3005,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer (Supercomputer)",
@@ -3168,10 +3154,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Build Engineer (Starship) - Nights",
@@ -3188,10 +3172,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Build Engineer (Super Heavy Booster)",
@@ -3247,10 +3229,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Integration & Test Engineer (Starship)",
@@ -3268,10 +3248,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Test engineering",
-    "Hydrodynamics & naval"
+    "Test engineering"
    ],
-   "fit": 9
+   "fit": 6
   },
   {
    "title": "Mechanical Engineer, NDE (Blades and Vanes Foundry)",
@@ -3763,10 +3742,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Fluids Systems (Supercomputer)",
@@ -4147,10 +4124,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer (Application Security)",
@@ -4204,10 +4179,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "CFD & analysis"
    ],
-   "fit": 11
+   "fit": 8
   },
   {
    "title": "Intern, Engineering Program Management",
@@ -4392,10 +4366,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "CFD & analysis"
    ],
-   "fit": 7
+   "fit": 4
   },
   {
    "title": "Manufacturing Engineer, Tool & Die Machining - 2nd Shift",
@@ -4771,10 +4744,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Fluids Systems Engineer, Space",
@@ -4940,8 +4911,8 @@
   {
    "title": "Product Sourcing Engineer, Mechanical",
    "company": "Anduril Industries",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
    "posted": "2026-12-04",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -4958,8 +4929,8 @@
   {
    "title": "Product Sourcing Engineer, Mechanical",
    "company": "Anduril Industries",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007",
    "posted": "2026-12-04",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6873,10 +6844,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Construction Foreman, Instrumentation & Controls",
@@ -6934,10 +6903,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 7
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Propulsion Engineer (Raptor Components)",
@@ -6977,10 +6944,9 @@
    "aero_company": true,
    "focus": [
     "Propulsion",
-    "Hydrodynamics & naval",
     "CFD & analysis"
    ],
-   "fit": 12
+   "fit": 9
   },
   {
    "title": "Regulatory Affairs Engineer (Starship)",
@@ -6997,10 +6963,8 @@
    ],
    "near": false,
    "aero_company": true,
-   "focus": [
-    "Hydrodynamics & naval"
-   ],
-   "fit": 5
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Thermal Engineer, Thermal & Fluid Analysis (Starship)",
@@ -7018,10 +6982,9 @@
    "near": false,
    "aero_company": true,
    "focus": [
-    "Hydrodynamics & naval",
     "CFD & analysis"
    ],
-   "fit": 7
+   "fit": 4
   },
   {
    "title": "Test and Launch Operations Engineer I - Vehicle",
