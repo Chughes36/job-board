@@ -150,7 +150,7 @@ FOCUS_AREAS = [
     ("Propulsion", 5, r"propulsion|\\bengines?\\b|combustion|turbine|rocket|thruster|turbomachinery|compressor|motor\b"),
     ("Test engineering", 4, r"test|validation|qualification|verification"),
     ("Research & lab", 4, r"research|scientist|laborator|\blab\b|r&d"),
-    ("Hydrodynamics & naval", 3, r"hydrodynamic|hydro\b|naval architect|marine|ship|undersea|submarine|maritime"),
+    ("Hydrodynamics & naval", 3, r"hydrodynamic|hydro\b|naval architect|marine|\\bships?\\b|shipbuild|undersea|submarine|maritime"),
     ("Conceptual design & systems", 3, r"conceptual|configuration|aircraft design|vehicle design|air vehicle|systems engineer|mission"),
     ("Wind energy & turbomachinery", 3, r"wind (turbine|energy|farm)|turbomachinery|blade|gas turbine"),
     ("Manufacturing & composites", 2, r"manufactur|composite|production|process engineer|tooling|additive|fabricat"),
