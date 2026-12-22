@@ -29,7 +29,7 @@ OUT = ROOT / "docs" / "jobs.json"
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.date().isoformat()
 UA = "Mozilla/5.0 (compatible; personal-job-board/1.0)"
-MAX_AGE_DAYS = 90  # drop postings older than this
+MAX_AGE_DAYS = 30  # only keep postings from the last month
 
 # ---------------------------------------------------------------- filtering
 # Core aerospace / mechanical words: a title with one of these always counts.
@@ -396,7 +396,7 @@ def main():
         first_seen = seen.get(key) or TODAY
         seen[key] = first_seen
         posted = j.get("posted") or first_seen
-        if posted < cutoff and first_seen < cutoff:
+        if posted < cutoff:
             continue
         jobs.append({
             "title": j["title"].strip(),
