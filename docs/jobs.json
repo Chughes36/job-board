@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T16:24+00:00",
- "count": 465,
+ "updated": "2026-12-22T17:25+00:00",
+ "count": 396,
  "sources": {
   "SpaceX": "ok: greenhouse/spacex",
   "Rocket Lab": "ok: greenhouse/rocketlab",
@@ -59,41 +59,25 @@
   "Boston Dynamics": "failed: greenhouse/bostondynamics: 404; ashby/bostondynamics: 404; lever/bostondynamics: 404",
   "Figure AI": "ok: greenhouse/figureai",
   "Blue Origin": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "Boeing": "ok: workday",
+  "Boeing": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Northrop Grumman": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "RTX (Raytheon, Pratt & Whitney, Collins)": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Leidos": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "SimplifyJobs lists": "ok: 2421 active postings"
+  "SimplifyJobs lists": "ok: 2422 active postings"
  },
  "jobs": [
   {
-   "title": "Phantom Works Associate Guidance & Control Engineer",
-   "company": "Boeing",
-   "location": "USA - Saint Charles, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/JR2026522356-Phantom-Works-Associate-Guidance---Control-Engineer_JR2026522356",
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Kennedy Space Center, FL",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Experienced-Systems-Engineer_JR2026531447-1",
+   "title": "Supplier Development Engineer, Turbomachinery (Raptor)",
+   "company": "SpaceX",
+   "location": "Hawthorne, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996366002?gh_jid=8996366002",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22",
    "source": "company site",
    "type": "Full-time",
    "entry": false,
    "disciplines": [
-    "Systems & test"
+    "Other engineering"
    ],
    "near": false,
    "aero_company": true
@@ -247,54 +231,6 @@
    "aero_company": true
   },
   {
-   "title": "Mid-Level P-8 Maintenance Controllers - Canada",
-   "company": "Boeing",
-   "location": "USA - NAS Jacksonville, FL",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---NAS-Jacksonville-FL/Mid-Level-P-8-Maintenance-Controllers---Canada_JR2026527737-1",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Air Proprietary Project Engineer",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Air-Proprietary-Project-Engineer_JR2026528223-1",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Information Technology Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Information-Technology-Engineer_JR2026529157-1",
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
    "title": "Junior Growth Production Engineer",
    "company": "Leidos",
    "location": "Reston, VA",
@@ -311,1116 +247,33 @@
    "aero_company": true
   },
   {
-   "title": "Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential**",
-   "company": "Boeing",
-   "location": "4 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330",
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Structural Design Engineer",
-   "company": "Boeing",
-   "location": "UKR - Kyiv, Ukraine",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/UKR---Kyiv-Ukraine/Structural-Design-Engineer_JR2026532181-1",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mission Operations Systems Engineer - Millennium Space Systems",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Mission-Operations-Systems-Engineer---Millennium-Space-Systems_JR2026530705",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate or Mid-Level Guidance Nav & Control Engineer (Navigation Sys/Inertial Sensor)",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Associate-or-Mid-Level-Guidance-Nav---Control-Engineer--Navigation-Sys-Inertial-Sensor-_JR2026512041-1",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Airworthiness & Regulatory Engineer (Regulatory Compliance)",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Airworthiness---Regulatory-Engineer--Regulatory-Compliance-_JR2026527574",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Systems Engineer \u2013 GVHMS",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Associate-Systems-Engineer---GVHMS_JR2026530566-1",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Systems Engineer - Product Owner",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Experienced-Systems-Engineer---Product-Owner_JR2026530557",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mission Systems Project Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mission-Systems-Project-Engineer_JR2026526493-1",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate or Experienced Fatigue & Fracture Analysis Engineer",
-   "company": "Boeing",
-   "location": "5 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-or-Experienced-Fatigue---Fracture-Analysis-Engineer_JR2026523733",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Entry Level Design and Analysis Engineer (Support Equipt Design - Elect)",
-   "company": "Boeing",
-   "location": "USA - Saint Charles, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227-1",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Astrodynamics Engineer (Entry-Level) - Millennium Space Systems",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Astrodynamics-Engineer--Entry-Level----Millennium-Space-Systems_JR2026530584-2",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Long Beach, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Long-Beach-CA/Mid-Level-Systems-Engineer_JR2026527582-1",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Quality Engineer - F-15",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Quality-Engineer---F-15_JR2026525176-1",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Electromagnetic Compatibility Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Electromagnetic-Compatibility-Engineer_JR2026526988-1",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Facilities Plant Engineer",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Experienced-Facilities-Plant-Engineer_JR2026527392",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Kennedy Space Center, FL",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Kennedy-Space-Center-FL/Associate-Systems-Engineer_JR2026532089-1",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Structural Analysis Engineer (Mid-Level)",
-   "company": "Boeing",
-   "location": "USA - Mesa, AZ",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Structural-Analysis-Engineer--Mid-Level-_JR2026527415",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Industrial Engineer (Entry & Associate Level)",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Industrial-Engineer--Entry---Associate-Level-_JR2026529498-1",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Satellite Systems Engineer (Associate)",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Schriever-SFB-CO/Satellite-Systems-Engineer--Associate-_JR2026529315-1",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Ground MILSATCOM Systems Engineer Support Analyst",
-   "company": "Boeing",
-   "location": "USA - Colorado Springs, CO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Ground-MILSATCOM-Systems-Engineer-Support-Analyst_JR2026526888-1",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Experienced-Systems-Engineer_JR2026520866",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Industrial Engineer (Fabrication)",
-   "company": "Boeing",
-   "location": "USA - Mesa, AZ",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Associate-Industrial-Engineer--Fabrication-_JR2026530766-1",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-level Industrial Engineer (Fabrication)",
-   "company": "Boeing",
-   "location": "USA - Mesa, AZ",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Mid-level-Industrial-Engineer--Fabrication-_JR2026530767-2",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Ground MILSATCOM Systems Engineer Trainer \u2013 (Associate or Mid-Level)",
-   "company": "Boeing",
-   "location": "USA - Colorado Springs, CO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Ground-MILSATCOM-Systems-Engineer-Trainer----Associate-or-Mid-Level-_JR2026511200-1",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Guidance Navigation and Control (GNC) Engineer",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Guidance-Navigation-and-Control-Engineer_JR2026529825",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Flight Test Engineer - Test Conductor (Associate or Experienced)",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Flight-Test-Engineer---Test-Conductor--Associate-or-Experienced-_JR2026523428",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Product Security Engineer (Product Security Engineer)",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Product-Security-Engineer--Product-Security-Engineer-_JR2026528543",
+   "title": "BAW Filter Design Engineer (Starlink/Akoustis)",
+   "company": "SpaceX",
+   "location": "Bastrop, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8967719002?gh_jid=8967719002",
    "posted": "2026-12-14",
    "first_seen": "2026-12-22",
    "source": "company site",
    "type": "Full-time",
    "entry": false,
    "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Product Security Engineer (Product Security Engineer)",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Product-Security-Engineer--Product-Security-Engineer-_JR2026528084",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Product Security Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Product-Security-Engineer_JR2026526065",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Systems Engineer (Systems Engineering Engineer-General)",
-   "company": "Boeing",
-   "location": "USA - Richardson, TX",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Richardson-TX/Systems-Engineer--Systems-Engineering-Engineer-General-_JR2026518839-1",
-   "posted": "2026-12-14",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Resource Controller (Associate)",
-   "company": "Boeing",
-   "location": "USA - Herndon, VA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Herndon-VA/Resource-Controller--Associate-_JR2026530684-1",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": true,
-   "aero_company": true
-  },
-  {
-   "title": "Structures & Payloads Design Engineer",
-   "company": "Boeing",
-   "location": "USA - Tukwila, WA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Structures---Payloads-Design-Engineer_JR2026500197-1",
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
     "Mechanical"
    ],
    "near": false,
    "aero_company": true
   },
   {
-   "title": "Configuration Management Engineer",
-   "company": "Boeing",
-   "location": "USA - Oklahoma City, OK",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Oklahoma-City-OK/Configuration-Management-Engineer_JR2026524836",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Configuration Management Engineer",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Configuration-Managaement-Engineer_JR2026529835-1",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "ACS Systems Engineer (Mid-Level)",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/ACS-Systems-Engineer--Mid-Level-_JR2026529302-1",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Comms & Sensor Systems Engineer/Scientist",
-   "company": "Boeing",
-   "location": "USA - Mesa, AZ",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Mesa-AZ/Comms---Sensor-Systems-Engineer-Scientist_JR2026504495",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Research",
-   "entry": false,
-   "disciplines": [
-    "Research",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "DSP Comm Engineer (Associate or Mid-level)",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/DSP-Comm-Engineer--Associate-or-Mid-level-_JR2026523658-1",
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Career Structures & Payload Design Engineer (Interior Configuration)",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Career-Structures---Payload-Design-Engineer--Interior-Configuration-_JR2026530919-1",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Guidance Navigation & Control (GNC) Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mid-Level-Guidance-Navigation---Control--GNC--Engineer_JR2026527843",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "T-7A Aero Performance Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/T-7A-Aero-Performance-Engineer_JR2026517267",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Mechanical Product Design and Analysis Engineer",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Associate-Mechanical-Product-Design-and-Analysis-Engineer_JR2026526130-1",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Phantom Works Mechanical Subsystems Design Architect",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Phantom-Works-Mechanical-Subsystems-Design-Architect_JR2026529524-1",
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Space Vehicle Engineer (Associate or Mid-Level)",
-   "company": "Boeing",
-   "location": "USA - Las Cruces, NM",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Las-Cruces-NM/Space-Vehicle-Engineer--Associate-or-Mid-Level-_JR2026525722-1",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Energy & robotics"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Phantom Works Industrial Engineer (Associate or Experienced)",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Phantom-Works-Industrial-Engineer--Associate-or-Experienced-_JR2026516517",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Manufacturing Engineer \u2013 Solar Cell Assembly (Experienced)",
-   "company": "Boeing",
-   "location": "USA - Sylmar, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Sylmar-CA/Manufacturing-Engineer---Solar-Cell-Assembly--Experienced-_JR2026523472-1",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Wiring Design and Installation Engineer",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Associate-Wiring-Design-and-Installation-Engineer_JR2026521892-2",
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Manufacturing Engineer - Structures & Propulsion - 2nd Shift - Millennium Space Systems",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Manufacturing-Engineer---Structures---Propulsion---2nd-Shift---Millennium-Space-Systems_JR2026517946-1",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Thermal Product Design Engineer",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Experienced-Thermal-Product-Design-Engineer_JR2026517178-1",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Heath, OH",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Heath-OH/Experienced-Systems-Engineer_JR2026524845-1",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Structural Analysis Engineer-Interiors Stress",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Mid-Level-Structural-Analysis-Engineer-Interiors-Stress_JR2026530408-1",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Aerodynamics Engineer (Aero-Stability & Control Analyst)",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Aerodynamics-Engineer--Aero-Stability---Control-Analyst-_JR2026520784",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate or Mid-Level Technical Analyst (Structural Analysis)",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Associate-or-Mid-Level-Technical-Analyst--Structural-Analysis-_JR2026529577-1",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mechanical Design and Analysis Engineer (Solar Array and Battery)\u2013 Satellites Systems",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Mechanical-Design-and-Analysis-Engineer--Solar-Array-and-Battery---Satellites-Systems_JR2026516836-1",
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Structural Analysis Engineer \u2013 Wing & Empennage",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Mid-Level-Structural-Analysis-Engineer---Wing---Empennage_JR2026530319",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Structures Design Engineer \u2013 Wing & Empennage",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Mid-Level-Structures-Design-Engineer---Wing---Empennage_JR2026530294-1",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate or Mid-Level Product Review Engineer (Liaison Engineer)",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Associate-or-Mid-Level-Product-Review-Engineer--Liaison-Engineer-_JR2026530923-1",
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Spacecraft Thermal Engineer (Early Career) - Millennium Space Systems",
-   "company": "Boeing",
-   "location": "USA - El Segundo, CA",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Thermal-Engineer--Early-Career----Millennium-Space-Systems_JR2026527322-1",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Vehicle Management System (VMS) Requirements Engineer - Experienced",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Vehicle-Management-System--VMS--Requirements-Engineer---Experienced_JR2026526446",
+   "title": "Spacecraft Propulsion Components Engineer I",
+   "company": "Rocket Lab",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8058075003",
    "posted": "2026-11-25",
    "first_seen": "2026-12-22",
    "source": "company site",
    "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Energy & robotics"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Phantom Works Guidance and Control Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Phantom-Works-Guidance-and-Control-Engineer_JR2026529784",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Systems Engineer",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/POL---Gdansk-Poland/Systems-Engineer_JR2026527492-1",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Project Engineer",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/GBR---Yeovil-UK/Project-Engineer_JR2026526590-2",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Systems Engineer",
-   "company": "Boeing",
-   "location": "USA - Colorado Springs, CO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Associate-Systems-Engineer_JR2026498654-1",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
    "entry": true,
    "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Guidance Navigation & Control (GNC) Engineer",
-   "company": "Boeing",
-   "location": "USA - Hazelwood, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Experienced-Guidance-Navigation---Control--GNC--Engineer_JR2026506706",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
     "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Associate Flight Controls Mechanical Hydraulics Design & Analysis Engineer",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Associate-Flight-Controls-Mechanical-Hydraulics-Design---Analysis-Engineer_JR2026524336-1",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Systems Engineer (Aerospace)",
-   "company": "Boeing",
-   "location": "2 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/GBR---Bristol-UK/Systems-Engineer--Aerospace-_JR2026525687-2",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Systems Engineer (Aerospace)",
-   "company": "Boeing",
-   "location": "3 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/GBR---Fleet-UK/Systems-Engineer--Aerospace-_JR2026525689-2",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Experienced Low Observables Mission Systems Integration Engineer",
-   "company": "Boeing",
-   "location": "USA - Berkeley, MO",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Low-Observables-Mission-Systems-Integration-Engineer_JR2026507771",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Obsolescence Engineer",
-   "company": "Boeing",
-   "location": "3 Locations",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/GBR---Gosport-UK/Obsolescence-Engineer_JR2026528459-2",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mid-Level Structural Analysis Engineer \u2013 Interiors Stress",
-   "company": "Boeing",
-   "location": "USA - North Charleston, SC",
-   "url": "https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Mid-Level-Structural-Analysis-Engineer---Interiors-Stress_JR2026514224-1",
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
    ],
    "near": false,
    "aero_company": true
@@ -1745,6 +598,23 @@
    ],
    "near": false,
    "aero_company": false
+  },
+  {
+   "title": "Hardware Test Engineer (Starlink)",
+   "company": "SpaceX",
+   "location": "Redmond, WA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-21",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
   },
   {
    "title": "Systems Engineer Co-op - Summer/Fall 2027",
@@ -2428,8 +1298,8 @@
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
    "company": "SpaceX",
-   "location": "Hawthorne, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002",
+   "location": "McGregor, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
    "posted": "2026-12-16",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2444,8 +1314,8 @@
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
    "company": "SpaceX",
-   "location": "McGregor, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
+   "location": "Hawthorne, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002",
    "posted": "2026-12-16",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2883,22 +1753,6 @@
   {
    "title": "System Safety Engineer",
    "company": "Anduril Industries",
-   "location": "Bellevue, Washington, United States; Costa Mesa, California, United States; Quincy, Massachusetts, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "System Safety Engineer",
-   "company": "Anduril Industries",
    "location": "Mountain View, California, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
    "posted": "2026-12-15",
@@ -2917,6 +1771,22 @@
    "company": "Anduril Industries",
    "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "System Safety Engineer",
+   "company": "Anduril Industries",
+   "location": "Bellevue, Washington, United States; Costa Mesa, California, United States; Quincy, Massachusetts, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
    "posted": "2026-12-15",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -5896,6 +4766,22 @@
    "aero_company": true
   },
   {
+   "title": "Product Quality Engineer - Barracuda",
+   "company": "Anduril Industries",
+   "location": "Santa Ana, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007",
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
    "title": "Systems Integration Engineer, Aircraft",
    "company": "Anduril Industries",
    "location": "Costa Mesa, California, United States",
@@ -5979,38 +4865,6 @@
   {
    "title": "Application Security Engineer, X Money",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Application Security Engineer, X Money",
-   "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Application Security Engineer, X Money",
-   "company": "SpaceX",
    "location": "Washington, DC",
    "url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
    "posted": "2026-11-30",
@@ -6029,6 +4883,38 @@
    "company": "SpaceX",
    "location": "New York City, NY",
    "url": "https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Application Security Engineer, X Money",
+   "company": "SpaceX",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Application Security Engineer, X Money",
+   "company": "SpaceX",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6220,22 +5106,6 @@
   {
    "title": "Mobile Android Engineer",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mobile Android Engineer",
-   "company": "SpaceX",
    "location": "New York City, NY",
    "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
    "posted": "2026-11-30",
@@ -6250,10 +5120,10 @@
    "aero_company": true
   },
   {
-   "title": "Mobile iOS Engineer",
+   "title": "Mobile Android Engineer",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6270,6 +5140,22 @@
    "company": "SpaceX",
    "location": "Palo Alto, CA",
    "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Mobile iOS Engineer",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6428,8 +5314,8 @@
   {
    "title": "Security Engineer, GRC Federal Frameworks",
    "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6460,6 +5346,22 @@
   {
    "title": "Security Engineer, GRC Federal Frameworks",
    "company": "SpaceX",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true
+  },
+  {
+   "title": "Security Engineer, GRC Federal Frameworks",
+   "company": "SpaceX",
    "location": "Washington, DC",
    "url": "https://boards.greenhouse.io/spacex/jobs/8957063002?gh_jid=8957063002",
    "posted": "2026-11-30",
@@ -6474,10 +5376,10 @@
    "aero_company": true
   },
   {
-   "title": "Security Engineer, GRC Federal Frameworks",
+   "title": "Security Engineer, Kubernetes",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6508,38 +5410,6 @@
   {
    "title": "Security Engineer, Kubernetes",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Security Engineer, Kubernetes",
-   "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Security Engineer, Kubernetes",
-   "company": "SpaceX",
    "location": "Washington, DC",
    "url": "https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002",
    "posted": "2026-11-30",
@@ -6551,6 +5421,22 @@
     "Other engineering"
    ],
    "near": true,
+   "aero_company": true
+  },
+  {
+   "title": "Security Engineer, Kubernetes",
+   "company": "SpaceX",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
    "aero_company": true
   },
   {
