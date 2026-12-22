@@ -80,6 +80,7 @@
     <div class="bar">
       <input type="search" id="q" placeholder="Search title, company or location (e.g. propulsion, CFD, Virginia)">
       <select id="sort">
+        <option value="fit">Best match for me</option>
         <option value="new">Newest first</option>
         <option value="company">Company A–Z</option>
       </select>
@@ -94,6 +95,7 @@
       <button class="chip" data-flag="aero">Aerospace &amp; defense employers</button>
       <button class="chip" data-flag="hideApplied">Hide applied</button>
     </div>
+    <div class="bar" id="focusChips"></div>
     <div class="stats" id="stats"></div>
     <div id="list"></div>
     <button class="btn more" id="more" hidden>Show more</button>
@@ -129,7 +131,11 @@ const store = {
 let JOBS = [], CFG = { companies: [], searches: [] }, shown = 60;
 const applied = store.get("applied", {});   // url -> {title, company, date, status, notes}
 const hidden = new Set(store.get("hidden", []));
-const state = store.get("filters", { types: ["Internship", "Full-time", "Research"], flags: [], sort: "new" });
+const state = store.get("filters", { types: ["Internship", "Full-time", "Research"], flags: [], sort: "fit" });
+if (!state.v2) { state.sort = "fit"; state.focus = []; state.v2 = true; }
+const FOCUS_NAMES = ["Wind tunnel & experimental aero", "Propulsion", "Test engineering", "Research & lab",
+  "Hydrodynamics & naval", "Conceptual design & systems", "Wind energy & turbomachinery",
+  "Manufacturing & composites", "Motorsport & automotive aero", "CFD & analysis"];
 const visits = store.get("visits", { prev: null, cur: null });
 const todayStr = new Date().toISOString().slice(0, 10);
 if (visits.cur !== todayStr) { visits.prev = visits.cur; visits.cur = todayStr; store.set("visits", visits); }
@@ -144,7 +150,14 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
   if (b.dataset.tab === "mine") renderMine();
 });
 
+$("#focusChips").innerHTML = '<span class="meta">Job type:</span>' + FOCUS_NAMES.map(n => `<button class="chip" data-focus="${n}">${n.replace(/&/g, "&amp;")}</button>`).join("");
+$("#focusChips").onclick = e => {
+  const c = e.target.closest("[data-focus]"); if (!c) return;
+  const i = state.focus.indexOf(c.dataset.focus); i >= 0 ? state.focus.splice(i, 1) : state.focus.push(c.dataset.focus);
+  store.set("filters", state); syncChips(); shown = 60; renderJobs();
+};
 function syncChips() {
+  document.querySelectorAll("#focusChips .chip").forEach(c => c.classList.toggle("on", state.focus.includes(c.dataset.focus)));
   document.querySelectorAll("#typeChips .chip").forEach(c => {
     const on = c.dataset.type ? state.types.includes(c.dataset.type) : state.flags.includes(c.dataset.flag);
     c.classList.toggle("on", on);
@@ -168,7 +181,9 @@ function filtered() {
     && (!f.has("near") || j.near)
     && (!f.has("aero") || j.aero_company)
     && (!f.has("hideApplied") || !applied[j.url])
+    && (!state.focus.length || (j.focus || []).some(x => state.focus.includes(x)))
     && (!q || (j.title + " " + j.company + " " + j.location).toLowerCase().includes(q)));
+  if (state.sort === "fit") out.sort((a, b) => (b.fit || 0) - (a.fit || 0) || b.first_seen.localeCompare(a.first_seen) || b.posted.localeCompare(a.posted));
   if (state.sort === "company") out.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
   return out;
 }
@@ -189,7 +204,7 @@ function renderJobs() {
           <span class="badge">${esc(j.type)}</span>
           ${j.entry ? '<span class="badge">Entry level</span>' : ""}
           ${j.near ? '<span class="badge near">Near home / remote</span>' : ""}
-          ${j.disciplines.map(d => `<span class="badge">${esc(d)}</span>`).join("")}
+          ${(j.focus && j.focus.length ? j.focus : j.disciplines).map(d => `<span class="badge">${esc(d)}</span>`).join("")}
         </div>
       </div>
       <div class="actions">

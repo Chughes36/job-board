@@ -42,7 +42,9 @@ STRONG = [
     r"aircraft", r"hypersonic", r"wind tunnel", r"composite", r"mechanism", r"avionics",
     r"manufacturing engineer", r"mechanical design", r"engine design",
     r"vehicle (design|dynamics|engineer)", r"orbital", r"space systems", r"wind energy",
-    r"hvac", r"heat transfer", r"materials (engineer|science)", r"additive", r"tooling engineer",
+    r"hvac", r"heat transfer", r"hydrodynamic", r"naval architect", r"turbomachinery",
+    r"motorsport", r"aerodynamicist", r"conceptual design", r"experimental", r"instrumentation engineer",
+    r"wind turbine", r"compressor", r"flow (physics|diagnostics)", r"materials (engineer|science)", r"additive", r"tooling engineer",
 ]
 # Generic engineering words: count only at an aerospace/defense company or a lab.
 WEAK = [
@@ -141,6 +143,34 @@ DISCIPLINES = [
     ("Energy & robotics", r"energy|nuclear|wind|hydro|robotic|vehicle"),
 ]
 DISC_RX = [(name, re.compile(rx, re.I)) for name, rx in DISCIPLINES]
+
+# Job types that fit Charles best, with how much each adds to the "best match" score.
+FOCUS_AREAS = [
+    ("Wind tunnel & experimental aero", 6, r"wind tunnel|experimental|aerodynamic|aerodynamicist|aero test|flow (physics|diagnostics)|\bpiv\b|instrumentation|aero\b|aerosciences?|aerothermo"),
+    ("Propulsion", 5, r"propulsion|\\bengines?\\b|combustion|turbine|rocket|thruster|turbomachinery|compressor|motor\b"),
+    ("Test engineering", 4, r"test|validation|qualification|verification"),
+    ("Research & lab", 4, r"research|scientist|laborator|\blab\b|r&d"),
+    ("Hydrodynamics & naval", 3, r"hydrodynamic|hydro\b|naval architect|marine|ship|undersea|submarine|maritime"),
+    ("Conceptual design & systems", 3, r"conceptual|configuration|aircraft design|vehicle design|air vehicle|systems engineer|mission"),
+    ("Wind energy & turbomachinery", 3, r"wind (turbine|energy|farm)|turbomachinery|blade|gas turbine"),
+    ("Manufacturing & composites", 2, r"manufactur|composite|production|process engineer|tooling|additive|fabricat"),
+    ("Motorsport & automotive aero", 3, r"motorsport|racing|race\b|vehicle dynamics|automotive|chassis"),
+    ("CFD & analysis", 2, r"\bcfd\b|computational|fluid|thermal|aerothermal|loads|stress|structur"),
+]
+FOCUS_RX = [(n, w, re.compile(rx, re.I)) for n, w, rx in FOCUS_AREAS]
+
+
+def fit(title, tags):
+    """Return (matching job types, score). A higher score is a better match."""
+    hits = [(n, w) for n, w, rx in FOCUS_RX if rx.search(title)]
+    score = sum(w for _, w in hits)
+    score += 4 if tags["type"] == "Internship" else 2 if tags["type"] == "Research" else 0
+    score += 1 if tags["entry"] else 0
+    score += 1 if tags["near"] else 0
+    score += 2 if tags["aero_company"] else 0
+    if re.search(r"aero|aeronaut|aircraft|flight|space", title, re.I):
+        score += 2
+    return [n for n, _ in hits], score
 
 
 def classify(title, location, company="", known_company=False):
@@ -248,7 +278,7 @@ def lever(slug):
 BOARDS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever}
 
 WORKDAY_SEARCHES = ["intern", "co-op", "aerospace engineer", "mechanical engineer",
-                    "entry level engineer"]
+                    "test engineer", "propulsion", "aerodynamics", "entry level engineer"]
 
 
 def _workday_date(text):
@@ -408,6 +438,7 @@ def main():
             "source": source,
             **tags,
         })
+        jobs[-1]["focus"], jobs[-1]["fit"] = fit(j["title"], tags)
 
     # forget postings that have been gone for a while so seen.json stays small
     live = {re.sub(r"[?#].*$", "", j["url"]).rstrip("/").lower() for j in jobs}

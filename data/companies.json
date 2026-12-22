@@ -482,7 +482,8 @@
   {
    "name": "GE Aerospace",
    "group": "Commercial aviation & engines",
-   "careers": "https://careers.geaerospace.com/"
+   "careers": "https://careers.geaerospace.com/",
+   "workday": "geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"
   },
   {
    "name": "Gulfstream",
@@ -686,7 +687,8 @@
   {
    "name": "NASA Jet Propulsion Laboratory",
    "group": "Government & national labs",
-   "careers": "https://www.jpl.nasa.gov/careers/"
+   "careers": "https://www.jpl.nasa.gov/careers/",
+   "workday": "citjpl.wd5.myworkdayjobs.com/Jobs"
   },
   {
    "name": "Johns Hopkins APL",
@@ -824,6 +826,21 @@
    "careers": "https://www.nsf.gov/crssprgm/reu/reu_search.jsp"
   },
   {
+   "name": "Calspan (wind tunnels & flight test)",
+   "careers": "https://www.calspan.com/careers/",
+   "group": "Government & national labs"
+  },
+  {
+   "name": "NSWC Carderock (naval hydrodynamics, MD)",
+   "careers": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Carderock/Careers/",
+   "group": "Government & national labs"
+  },
+  {
+   "name": "Arnold Engineering Development Complex (wind tunnels, TN)",
+   "careers": "https://www.arnold.af.mil/",
+   "group": "Government & national labs"
+  },
+  {
    "name": "Tesla",
    "group": "Mechanical, energy & automotive",
    "careers": "https://www.tesla.com/careers"
@@ -840,7 +857,8 @@
   {
    "name": "GE Vernova",
    "group": "Mechanical, energy & automotive",
-   "careers": "https://careers.gevernova.com/"
+   "careers": "https://careers.gevernova.com/",
+   "workday": "gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
   },
   {
    "name": "Siemens Energy",
@@ -949,6 +967,42 @@
    "name": "Vertiv",
    "group": "Mechanical, energy & automotive",
    "careers": "https://www.vertiv.com/en-us/about/careers/"
+  },
+  {
+   "name": "Hendrick Motorsports",
+   "careers": "https://www.hendrickmotorsports.com/careers",
+   "workday": "hendrick.wd5.myworkdayjobs.com/HMSCareers",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Haas F1 Team (US)",
+   "careers": "https://www.haasf1team.com/careers",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Team Penske",
+   "careers": "https://www.teampenske.com/careers/",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Joe Gibbs Racing",
+   "careers": "https://www.joegibbsracing.com/careers/",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Andretti Global",
+   "careers": "https://www.andretti.com/careers/",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Siemens Gamesa (wind)",
+   "careers": "https://www.siemensgamesa.com/careers",
+   "group": "Motorsport, wind & turbomachinery"
+  },
+  {
+   "name": "Vestas (US)",
+   "careers": "https://careers.vestas.com/",
+   "group": "Motorsport, wind & turbomachinery"
   }
  ],
  "searches": [
@@ -1023,6 +1077,26 @@
   {
    "name": "Virginia Space Grant Consortium",
    "url": "https://vsgc.odu.edu/"
+  },
+  {
+   "name": "LinkedIn: wind tunnel / experimental aerodynamics (US)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=wind%20tunnel%20engineer&location=United%20States&f_TPR=r2592000"
+  },
+  {
+   "name": "LinkedIn: propulsion test engineer intern (US)",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=propulsion%20test%20intern&location=United%20States&f_TPR=r2592000"
+  },
+  {
+   "name": "Indeed: aerodynamics engineer, entry level",
+   "url": "https://www.indeed.com/jobs?q=aerodynamics+engineer+entry+level&fromage=30"
+  },
+  {
+   "name": "USAJobs: research engineer, students & recent grads",
+   "url": "https://www.usajobs.gov/search/results/?k=research%20engineer&hp=student&hp=graduates"
+  },
+  {
+   "name": "USAJobs: Carderock (naval hydrodynamics)",
+   "url": "https://www.usajobs.gov/search/results/?k=Carderock"
   }
  ]
 }
