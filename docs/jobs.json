@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T17:25+00:00",
- "count": 396,
+ "updated": "2026-12-22T21:19+00:00",
+ "count": 404,
  "sources": {
   "SpaceX": "ok: greenhouse/spacex",
   "Rocket Lab": "ok: greenhouse/rocketlab",
@@ -63,9 +63,49 @@
   "Northrop Grumman": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "RTX (Raytheon, Pratt & Whitney, Collins)": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Leidos": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "SimplifyJobs lists": "ok: 2422 active postings"
+  "GE Aerospace": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
+  "NASA Jet Propulsion Laboratory": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
+  "GE Vernova": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
+  "Hendrick Motorsports": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
+  "SimplifyJobs lists": "ok: 2462 active postings"
  },
  "jobs": [
+  {
+   "title": "RFIC Design Engineer (RFIC Engineering)",
+   "company": "SpaceX",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996358002?gh_jid=8996358002",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "RFIC Design Engineer (RFIC Engineering)",
+   "company": "SpaceX",
+   "location": "Irvine, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996216002?gh_jid=8996216002",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
   {
    "title": "Supplier Development Engineer, Turbomachinery (Raptor)",
    "company": "SpaceX",
@@ -80,7 +120,215 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion",
+    "Wind energy & turbomachinery"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "C++ Engineer, High-Performance Systems",
+   "company": "Anduril Industries",
+   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335042007?gh_jid=5335042007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Manufacturing Engineer, Materials and Processes, Space",
+   "company": "Anduril Industries",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334944007?gh_jid=5334944007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Manufacturing Engineer, PCBA, Space",
+   "company": "Anduril Industries",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334934007?gh_jid=5334934007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Manufacturing Engineer, Power and Harness, Space",
+   "company": "Anduril Industries",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334905007?gh_jid=5334905007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Manufacturing Engineer, Thermal, Space",
+   "company": "Anduril Industries",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334883007?gh_jid=5334883007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites",
+    "CFD & analysis"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Research Scientist",
+   "company": "Anduril Industries",
+   "location": "Fort Collins, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Research Scientist",
+   "company": "Anduril Industries",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Tooling Design Engineer, Omen",
+   "company": "Anduril Industries",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334855007?gh_jid=5334855007",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Chemical Engineering Research Assistant",
+   "company": "Pennsylvania State University",
+   "location": "University Park, State College, PA",
+   "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Chemical-Engineering-Research-Assistant_REQ_0000085248-1",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "Simplify list",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Associate Integration and Test Engineer",
+   "company": "L3Harris Technologies",
+   "location": "Palm Bay, FL",
+   "url": "https://jobs.l3harris.com/job/Palm-Bay-Associate,-Integration-&-Test-Engineer-FL-32905/1460770100/?ats=successfactors",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Development Test Engineer (Starshield)",
@@ -96,7 +344,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Process Engineer, MCM Manufacturing - Satellites (Starlink)",
@@ -113,7 +365,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "RFIC Design Engineer (RFIC Engineering)",
@@ -129,7 +385,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "RFIC Layout Designer (RFIC Engineering)",
@@ -145,7 +403,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Flight Test Engineer, Skillbridge",
@@ -162,7 +422,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Manufacturing Engineer, Avionics Production",
@@ -179,7 +443,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Test Engineer, Drones",
@@ -196,7 +464,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "NX CAD Support Engineer",
@@ -212,7 +485,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Thermal Engineer",
@@ -228,7 +503,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Junior Growth Production Engineer",
@@ -244,7 +523,11 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 6
   },
   {
    "title": "BAW Filter Design Engineer (Starlink/Akoustis)",
@@ -260,23 +543,29 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
-   "title": "Spacecraft Propulsion Components Engineer I",
-   "company": "Rocket Lab",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8058075003",
-   "posted": "2026-11-25",
+   "title": "Scientific Instrumentation Engineer",
+   "company": "Woods Hole Oceanographic Institution",
+   "location": "Woods Hole, Falmouth, MA",
+   "url": "https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Scientific-Instrumentation-Engineer_JR100693",
+   "posted": "2026-12-04",
    "first_seen": "2026-12-22",
-   "source": "company site",
+   "source": "Simplify list",
    "type": "Full-time",
-   "entry": true,
+   "entry": false,
    "disciplines": [
-    "Aerospace"
+    "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": false,
+   "focus": [
+    "Wind tunnel & experimental aero"
+   ],
+   "fit": 6
   },
   {
    "title": "Process Engineer, Industrial Water Treatment (Starship)",
@@ -292,7 +581,12 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "Manufacturing & composites"
+   ],
+   "fit": 7
   },
   {
    "title": "Security Engineer (Identity and Access Management)",
@@ -308,10 +602,12 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
-   "title": "Mechanical Design Engineer \u2013 Launch Pad Structures & Mechanisms (Cape Canaveral)",
+   "title": "Mechanical Design Engineer \u2013 Launch Pad Structures & Mechanisms",
    "company": "Stoke Space",
    "location": "Cape Canaveral, Florida",
    "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6303019004",
@@ -325,7 +621,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Mission Operations, EW",
@@ -341,7 +641,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Sustaining Hardware Engineer, Imaging",
@@ -357,7 +661,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Design Certification Engineer, Cabin Systems",
@@ -373,7 +679,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Austin, TX",
@@ -389,7 +697,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Cleveland, OH",
@@ -405,7 +715,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Louisville, KY",
@@ -421,7 +733,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Newark, NJ",
@@ -437,7 +751,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Sacramento, CA",
@@ -453,7 +769,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer - Salt Lake City, UT",
@@ -469,7 +787,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Product Engineer, Early Career (Budapest, HU)",
@@ -485,7 +805,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Production Support Engineer - Austin, TX",
@@ -501,7 +823,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Cleveland, OH",
@@ -517,7 +843,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Louisville, KY",
@@ -533,7 +863,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Newark, NJ",
@@ -549,7 +883,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Sacramento, CA",
@@ -565,7 +903,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Salt Lake City, UT",
@@ -581,7 +923,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Summer Intern - Structure & Simulation, AIDD",
@@ -597,24 +943,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": false
-  },
-  {
-   "title": "Hardware Test Engineer (Starlink)",
-   "company": "SpaceX",
-   "location": "Redmond, WA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-21",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical",
-    "Systems & test"
+   "aero_company": false,
+   "focus": [
+    "CFD & analysis"
    ],
-   "near": false,
-   "aero_company": true
+   "fit": 6
   },
   {
    "title": "Systems Engineer Co-op - Summer/Fall 2027",
@@ -630,7 +963,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 9
   },
   {
    "title": "Manufacturing Engineer",
@@ -646,7 +983,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Associate/Entry Level Design, Analysis and Test Engineer",
@@ -662,7 +1003,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Automation & Controls Engineer, Insource Manufacturing (Starlink)",
@@ -678,7 +1023,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Materials Engineer, Metallurgy (Raptor)",
@@ -694,7 +1043,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Production Scheduler (Starship Mechanisms)",
@@ -710,7 +1061,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "Manufacturing & composites"
+   ],
+   "fit": 7
   },
   {
    "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
@@ -727,7 +1083,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Test Engineer I",
@@ -743,7 +1101,11 @@
     "Systems & test"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Avionics Test Automation Engineer I",
@@ -760,7 +1122,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Spacecraft Systems Flight Safety Engineer, Re-Entry Vehicles",
@@ -777,7 +1143,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 5
   },
   {
    "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
@@ -793,7 +1161,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
   },
   {
    "title": "Mission Architect",
@@ -809,7 +1181,11 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
   },
   {
    "title": "Mission Architect - Commercial",
@@ -825,7 +1201,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Manufacturing Test Engineer",
@@ -842,7 +1222,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Spacecraft Qualification Engineer",
@@ -858,7 +1243,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Production Application Engineering",
@@ -874,7 +1263,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Weapons Integration Engineer",
@@ -890,7 +1283,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer",
@@ -906,7 +1301,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Test Engineer",
@@ -923,7 +1322,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "S&A Mechanical Intern",
@@ -939,7 +1343,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": false
+   "aero_company": false,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Performance Engineering Summer Associate Intern",
@@ -955,7 +1361,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 7
   },
   {
    "title": "Operations Engineer, Facilities (Starlink)",
@@ -971,7 +1379,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Supplier Development Engineer, Harnessing (Starlink)",
@@ -987,7 +1397,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Supplier Development Engineer, Mechanical (Starshield)",
@@ -1003,7 +1415,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Supplier Development Engineer, PCBA (Starlink)",
@@ -1019,7 +1433,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Thermal Engineer (Starlink)",
@@ -1035,7 +1451,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "HITL Engineer I: Development and Test",
@@ -1051,7 +1471,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Mechanical Engineer",
@@ -1067,23 +1491,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Harness Design Engineer",
-   "company": "Vast",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/vast/jobs/4737289006?gh_jid=4737289006",
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Sensors Development Engineer",
@@ -1099,7 +1509,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Associate Systems Security Engineer, Program Protection",
@@ -1115,7 +1527,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Component Manufacturing Process Engineer",
@@ -1131,7 +1545,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Test Engineer - Product & Integration Test",
@@ -1148,7 +1566,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Operations Analyst, Quality Control",
@@ -1164,7 +1587,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Test Engineer Intern",
@@ -1180,7 +1605,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Acoustics Engineer (Supercomputer)",
@@ -1196,7 +1625,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Dynamics Engineer (Supercompute Power Generation)",
@@ -1212,7 +1643,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Electric Propulsion Engineer, Mechanical (Starshield)",
@@ -1229,7 +1662,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Environmental Engineer, NVH (Power Generation)",
@@ -1245,7 +1682,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Fiber Engineer",
@@ -1261,7 +1700,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Materials Engineer, Metals (Starship)",
@@ -1277,55 +1718,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Operations Engineer, EHS Communications & Engagement",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8987180002?gh_jid=8987180002",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
    ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Operations Engineer, EHS Communications & Engagement",
-   "company": "SpaceX",
-   "location": "McGregor, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Operations Engineer, EHS Communications & Engagement",
-   "company": "SpaceX",
-   "location": "Hawthorne, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002",
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "fit": 5
   },
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
@@ -1341,7 +1738,63 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "company": "SpaceX",
+   "location": "McGregor, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "company": "SpaceX",
+   "location": "Hawthorne, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Operations Engineer, EHS Communications & Engagement",
+   "company": "SpaceX",
+   "location": "Starbase, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987180002?gh_jid=8987180002",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Outside Plant Engineer",
@@ -1357,7 +1810,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "2027 Product Sourcing Engineer Intern",
@@ -1373,7 +1828,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Government Property Inventory Control Analyst",
@@ -1389,7 +1846,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Inventory Control Systems Analyst",
@@ -1405,7 +1864,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer",
@@ -1421,7 +1882,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Engineer, Electromagnetic Warfare",
@@ -1437,7 +1902,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Sourcing Engineer, Mechanical",
@@ -1453,7 +1922,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Junior Avionics Test Engineer",
@@ -1470,7 +1941,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Multi-Site Planner, Aircraft Subassemblies",
@@ -1486,7 +1961,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Field Service Engineer - Orlando",
@@ -1502,7 +1979,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Service Engineer- Raleigh",
@@ -1518,7 +1997,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Production Support Engineer - Orlando",
@@ -1534,7 +2015,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Production Support Engineer - Raleigh",
@@ -1550,7 +2035,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Acoustic Engineer",
@@ -1566,7 +2055,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Build Reliability Engineer (Starship Structures)",
@@ -1583,7 +2074,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "CFD & analysis"
+   ],
+   "fit": 7
   },
   {
    "title": "Carrier Relations Engineer",
@@ -1599,7 +2095,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Electromagnetic Effects Test Engineer (Space Environments)",
@@ -1616,7 +2114,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Industrial Engineer (Starship)",
@@ -1632,7 +2134,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Millwright (Gas/Steam Turbines), Mobile Construction",
@@ -1648,25 +2154,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Manufacturing Test Engineer I, Vehicle Integration",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8987558002?gh_jid=8987558002",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical",
-    "Systems & test",
-    "Energy & robotics"
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
    ],
-   "near": false,
-   "aero_company": true
+   "fit": 7
   },
   {
    "title": "Structures Fabricator - (Spray Application and Insulation)",
@@ -1682,7 +2174,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites",
+    "CFD & analysis"
+   ],
+   "fit": 6
   },
   {
    "title": "Mechanisms Engineer",
@@ -1698,7 +2195,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Actuation Test Engineer",
@@ -1714,7 +2213,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Integration & Test Engineer, Mechanical",
@@ -1731,7 +2234,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Manufacturing Engineer, Barracuda Energetics Integration",
@@ -1748,39 +2255,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "System Safety Engineer",
-   "company": "Anduril Industries",
-   "location": "Mountain View, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
    ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "System Safety Engineer",
-   "company": "Anduril Industries",
-   "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "fit": 4
   },
   {
    "title": "System Safety Engineer",
@@ -1796,7 +2275,45 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "System Safety Engineer",
+   "company": "Anduril Industries",
+   "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "System Safety Engineer",
+   "company": "Anduril Industries",
+   "location": "Mountain View, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Systems Integration & Test",
@@ -1812,7 +2329,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Energetics Safety Engineer",
@@ -1828,7 +2349,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Energetics Safety Engineer, Flight & Test",
@@ -1845,7 +2368,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Intern, Flight Operations",
@@ -1861,7 +2388,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 8
   },
   {
    "title": "Undergraduate Research Assistant Intern",
@@ -1877,7 +2406,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
   },
   {
    "title": "Automation & Controls Engineer, Launch Pad (Starship)",
@@ -1893,7 +2426,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Avionics Engineer (Manufacturing & Test)",
@@ -1911,7 +2448,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Environmental Engineer, Industrial Waste & Waste Water",
@@ -1927,7 +2469,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer, Chemical Systems, Solar Cells (Starlink)",
@@ -1943,7 +2487,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer, HVAC & Cleanroom Systems, Solar Cells (Starlink)",
@@ -1959,7 +2505,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer, Process Gas Systems, Solar Cells (Starlink)",
@@ -1975,7 +2523,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer, Process Water, Solar Cells (Starlink)",
@@ -1991,7 +2541,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operations Engineer, Solar Ingot/Wafer & Cells (Starlink)",
@@ -2007,7 +2559,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Propulsion Engineer (Raptor Flight)",
@@ -2023,7 +2577,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 9
   },
   {
    "title": "Test Engineer, Integration (Starship)",
@@ -2039,7 +2597,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Hydrodynamics & naval"
+   ],
+   "fit": 9
   },
   {
    "title": "Development Test Engineer",
@@ -2055,7 +2618,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Test Engineer I, Structures Test",
@@ -2072,7 +2639,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "CFD & analysis"
+   ],
+   "fit": 9
   },
   {
    "title": "Fleet Operations Engineer, Automation",
@@ -2088,7 +2660,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Fleet Operations",
@@ -2104,7 +2678,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Development Test Engineer (Prism)",
@@ -2120,7 +2696,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Mechanical Engineer (Prism)",
@@ -2136,7 +2716,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer, Battlespace Awareness",
@@ -2153,7 +2735,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 6
   },
   {
    "title": "Product Support Engineer, Copperhead",
@@ -2169,7 +2755,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Junior Avionics Engineer \u2013 Long Range",
@@ -2185,7 +2773,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Packaging Engineer, Manufacturing Engineering",
@@ -2201,7 +2791,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Systems Integration Engineer Intern [Winter 2027]",
@@ -2217,7 +2811,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Engineering Applications Developer Intern",
@@ -2233,7 +2829,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Innovation Engineer - Multiple Teams",
@@ -2249,7 +2847,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Civil Engineer",
@@ -2265,7 +2865,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Wet Etch Process Engineer, Solar Cells (Starlink)",
@@ -2281,7 +2883,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Product Engineer Intern - Applications Engineering",
@@ -2297,7 +2903,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Automation & Controls Engineer (Power Generation & Utilities)",
@@ -2313,7 +2921,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Avionics Build Reliability Engineer (Starship)",
@@ -2330,7 +2940,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "DSP Engineer (Starshield)",
@@ -2346,7 +2960,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "GNC Engineer, Fleet Management (Starshield)",
@@ -2362,7 +2978,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer - Supplier Development (Starlink)",
@@ -2378,7 +2996,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Materials Engineer, Welding (Starship)",
@@ -2394,7 +3016,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Mechanical Engineer (Supercomputer)",
@@ -2410,7 +3036,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Hardware Integration Engineer",
@@ -2427,7 +3055,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Components Engineer",
@@ -2443,7 +3073,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Materials & Processes Engineer (Contamination Control)",
@@ -2459,7 +3091,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Roadrunner",
@@ -2475,7 +3109,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Systems Engineering Intern",
@@ -2491,7 +3127,11 @@
     "Systems & test"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 10
   },
   {
    "title": "Associate Manufacturing Engineer",
@@ -2507,7 +3147,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": false
+   "aero_company": false,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 3
   },
   {
    "title": "Build Engineer (Starship)",
@@ -2523,7 +3167,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Build Engineer (Starship) - Nights",
@@ -2539,7 +3187,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Build Engineer (Super Heavy Booster)",
@@ -2555,7 +3207,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Electromagnetic Effects Test Engineer (Space Environments)",
@@ -2572,7 +3226,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Integration Engineer (Starship)",
@@ -2588,7 +3246,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Integration & Test Engineer (Starship)",
@@ -2604,7 +3266,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Hydrodynamics & naval"
+   ],
+   "fit": 9
   },
   {
    "title": "Mechanical Engineer, NDE (Blades and Vanes Foundry)",
@@ -2620,7 +3287,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Wind energy & turbomachinery"
+   ],
+   "fit": 5
   },
   {
    "title": "Metallization Process Engineer, Solar Cells (Starlink)",
@@ -2636,7 +3307,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Process Engineer (Starlink/Akoustis)",
@@ -2652,7 +3327,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Product Compliance Engineer (Starlink)",
@@ -2668,7 +3347,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Reliability Engineer (Starlink/Akoustis)",
@@ -2684,7 +3365,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Test Operations Engineer (Starlink)",
@@ -2700,7 +3383,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Welding Engineer, Solar (Starlink)",
@@ -2716,7 +3403,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Integration Responsible Engineer",
@@ -2732,7 +3421,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
@@ -2749,7 +3440,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Propulsion Test Engineer",
@@ -2766,7 +3461,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion",
+    "Test engineering"
+   ],
+   "fit": 11
   },
   {
    "title": "Manufacturing Test Engineer, Centralized Manufacturing",
@@ -2783,7 +3483,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Manufacturing Test Engineer, Connected Warfare",
@@ -2800,7 +3505,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
   },
   {
    "title": "Commissioning Assistant Engineer, Marauder",
@@ -2816,7 +3526,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Design Engineer, Battery R&D",
@@ -2833,7 +3547,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 8
   },
   {
    "title": "Technologist, Flight Controls",
@@ -2849,7 +3567,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Systems Engineer Intern",
@@ -2865,7 +3585,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 9
   },
   {
    "title": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
@@ -2881,7 +3605,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": false
+   "aero_company": false,
+   "focus": [
+    "Motorsport & automotive aero"
+   ],
+   "fit": 7
   },
   {
    "title": "Undersea Systems Engineer",
@@ -2897,7 +3625,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "Conceptual design & systems"
+   ],
+   "fit": 8
   },
   {
    "title": "Systems Engineer",
@@ -2913,7 +3646,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Civil Engineer, Starbase Development (Residential)",
@@ -2929,7 +3666,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Datacenter Reliability Engineer",
@@ -2945,7 +3684,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Factory Build Engineer (Starlink Production)",
@@ -2961,7 +3702,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Factory Engineer (Starlink Production)",
@@ -2977,7 +3722,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Field Engineer, Enterprise",
@@ -2993,7 +3742,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Hardware Reliability Engineer (Starship Avionics)",
@@ -3011,7 +3762,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Mechanical Engineer, Fluids Systems (Supercomputer)",
@@ -3027,7 +3782,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Operations Engineer (Starlink Production)",
@@ -3043,7 +3802,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Engineer I, Integrated Components",
@@ -3059,7 +3822,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
   },
   {
    "title": "Security Operations Engineer",
@@ -3075,7 +3842,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Technical Export Compliance Engineer",
@@ -3091,7 +3860,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Flight Test Engineer - Advanced Effects",
@@ -3108,7 +3879,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Integration and Test Engineer, Iron Bird",
@@ -3124,7 +3899,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Product Sourcing Engineer, Energetics & Propellant Chemicals",
@@ -3140,7 +3919,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Development Test Engineering Intern",
@@ -3156,7 +3937,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Manufacturing Quality Engineer \u2014 Electromechanical Systems",
@@ -3173,7 +3958,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer",
@@ -3189,7 +3978,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer - Entry Level",
@@ -3205,7 +3996,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
@@ -3221,7 +4014,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
   },
   {
    "title": "Engineer Intern",
@@ -3237,7 +4034,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Test Automation Engineering Intern",
@@ -3253,7 +4052,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Component Engineer",
@@ -3269,7 +4072,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Developer Experience Engineer",
@@ -3285,7 +4090,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer - V5 Assembly (Starlink)",
@@ -3301,7 +4108,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Operations Engineer (Starshield)",
@@ -3317,7 +4128,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operations Engineer (Starship)",
@@ -3333,7 +4146,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Security Engineer (Application Security)",
@@ -3349,7 +4166,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer (Platform Security)",
@@ -3365,7 +4184,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Structures Engineering Internship - Spring 2027",
@@ -3381,7 +4202,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "CFD & analysis"
+   ],
+   "fit": 11
   },
   {
    "title": "Intern, Engineering Program Management",
@@ -3397,7 +4223,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Structural Analyst",
@@ -3413,7 +4241,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer",
@@ -3429,7 +4261,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Product Design Engineer, New Products",
@@ -3445,7 +4279,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Robotic Systems Integration Engineer",
@@ -3462,7 +4298,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Systems Architecture Engineer Intern - LV Architecture",
@@ -3478,7 +4316,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Product Support Engineer Intern - Service Engineering",
@@ -3494,7 +4334,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "GNC Engineer, Device Navigation and Beam Pointing (Starlink)",
@@ -3510,7 +4352,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Integration & Test Engineer (Falcon)",
@@ -3526,7 +4370,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Loads Engineer (Starship)",
@@ -3542,7 +4390,12 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "CFD & analysis"
+   ],
+   "fit": 7
   },
   {
    "title": "Manufacturing Engineer, Tool & Die Machining - 2nd Shift",
@@ -3558,7 +4411,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)",
@@ -3574,7 +4431,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Port Engineer, Marine & Transport Engineering",
@@ -3590,7 +4449,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Quality Systems Engineer",
@@ -3606,7 +4469,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Supplier Development Engineer, Fabrications",
@@ -3622,7 +4489,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Supplier Development Engineer, Fabrications (Launch Site)",
@@ -3638,7 +4509,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Supplier Development Engineer, Fluids Systems",
@@ -3654,7 +4529,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Avionics Test Engineer I",
@@ -3671,7 +4550,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Mechanical Engineer, Aircraft",
@@ -3688,7 +4571,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer, Missiles",
@@ -3704,7 +4589,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Propulsion Engineer, High Speed Missiles (Ramjet Integration)",
@@ -3721,7 +4608,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Propulsion Engineer, High Speed Missiles (Solid Rocket Motor Integration)",
@@ -3738,7 +4629,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Propulsion Engineer, Subsonic Missiles (Air Breathing Engine Integration)",
@@ -3756,7 +4651,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Propulsion Integration Engineer, Aircraft",
@@ -3773,7 +4672,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 9
   },
   {
    "title": "Technical Field Operations Engineer, Hazard Zone Deployment",
@@ -3789,7 +4692,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "R+D Reliability/Test Engineer - Entry level",
@@ -3805,7 +4710,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Systems Integration & Test Intern",
@@ -3821,7 +4730,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Associate Integration & Test Engineer",
@@ -3837,7 +4750,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
   },
   {
    "title": "Automation & Controls Engineer, Starship Launch Pad",
@@ -3853,7 +4770,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Fluids Systems Engineer, Space",
@@ -3871,7 +4792,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems",
+    "CFD & analysis"
+   ],
+   "fit": 9
   },
   {
    "title": "Mechanical Engineer - Diagnostics",
@@ -3887,7 +4813,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Design Verification Engineer (Irvine)",
@@ -3903,7 +4831,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Mechanical Engineer, Soft Goods Manufacturing",
@@ -3919,7 +4851,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer (Starlink Components)",
@@ -3935,7 +4871,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Vehicle Structures Engineer I (Thrust Structure)",
@@ -3952,7 +4890,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 5
   },
   {
    "title": "Avionics Manufacturing Engineer",
@@ -3969,7 +4911,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Tooling Engineer, Fury",
@@ -3985,23 +4931,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Product Sourcing Engineer, Mechanical",
-   "company": "Anduril Industries",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
    ],
-   "near": false,
-   "aero_company": true
+   "fit": 4
   },
   {
    "title": "Product Sourcing Engineer, Mechanical",
@@ -4017,7 +4951,27 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Product Sourcing Engineer, Mechanical",
+   "company": "Anduril Industries",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Systems Engineer, Advanced Concepts",
@@ -4033,7 +4987,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Technical Operations Engineer, Air Defense (FDE) (Maritime)",
@@ -4049,7 +5007,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Aeroacoustics Engineer, New Products",
@@ -4065,7 +5027,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Robotics Intern - Research Transfer and Operations",
@@ -4082,7 +5046,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
   },
   {
    "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
@@ -4098,7 +5066,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Manufacturing Engineer (Raptor Valves Machining)",
@@ -4114,7 +5084,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Product Engineer (Starlink Enterprise)",
@@ -4130,7 +5104,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Spacecraft Propulsion Engineer",
@@ -4146,7 +5122,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 9
   },
   {
    "title": "Product Security Engineer",
@@ -4162,7 +5142,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "DevSecOps Engineer",
@@ -4178,7 +5160,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Aviation Maintenance Engineer",
@@ -4194,7 +5178,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Battery Welding Engineer",
@@ -4210,7 +5196,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Flight Test Engineer, Rotorcraft",
@@ -4227,7 +5215,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Product Sourcing Engineer",
@@ -4243,7 +5235,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "System Diagnostic Engineer",
@@ -4259,7 +5253,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Supplier Quality Systems Engineer",
@@ -4275,7 +5271,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Product Quality Engineer, CMM",
@@ -4291,7 +5291,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Insulation & Composites Engineer",
@@ -4307,7 +5309,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Robotics Intern - Tactile Sensing",
@@ -4323,7 +5329,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Build Engineer (Enterprise Products)",
@@ -4339,7 +5347,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Dynamics Engineer",
@@ -4355,7 +5365,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Test Engineer (Starshield)",
@@ -4371,7 +5383,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Power System Test Engineer, Expeditionary Systems",
@@ -4387,7 +5403,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Director of Internal Controls",
@@ -4403,7 +5423,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Aircraft Spares Strategist",
@@ -4419,7 +5441,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Qualification Engineer - Wiring Systems, Low Voltage",
@@ -4435,7 +5459,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Hardware Validation Engineer Intern - Optimus",
@@ -4451,7 +5479,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Test Engineer Intern - Vehicle Engineering",
@@ -4468,7 +5500,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   },
   {
    "title": "Engineer Intern",
@@ -4484,7 +5520,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "CAE Engineer Intern - Drive Systems",
@@ -4500,7 +5538,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Fire Protection Engineer",
@@ -4516,7 +5556,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer (Starmind)",
@@ -4532,7 +5574,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer, Dynamics & Satellite Structures (Starmind)",
@@ -4549,7 +5595,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer, Harnessing & Avionics (Starmind)",
@@ -4566,7 +5616,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Mechanisms (Starmind)",
@@ -4582,7 +5634,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Vehicle Engineer, Aviation (Starlink)",
@@ -4598,7 +5652,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Quality Engineer I",
@@ -4614,7 +5670,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Actuation and Fluid Power Systems Engineer, Aircraft",
@@ -4632,7 +5690,12 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems",
+    "CFD & analysis"
+   ],
+   "fit": 9
   },
   {
    "title": "Electromechanical Engineer, Aircraft",
@@ -4649,7 +5712,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Electromechanical Engineer, Missiles",
@@ -4665,7 +5730,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Fuel Systems Engineer, Aircraft",
@@ -4682,7 +5749,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
   },
   {
    "title": "Fuel Systems Engineer, Missiles",
@@ -4698,7 +5769,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Mass Properties Engineer, Aircraft",
@@ -4714,7 +5789,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Mass Properties Engineer, Missiles",
@@ -4730,7 +5807,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanisms Engineer, Aircraft",
@@ -4747,7 +5826,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Mechanisms Engineer, Missiles",
@@ -4763,23 +5844,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Product Quality Engineer - Barracuda",
-   "company": "Anduril Industries",
-   "location": "Santa Ana, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Systems Integration Engineer, Aircraft",
@@ -4796,7 +5863,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Systems Integration Engineer, Missiles",
@@ -4812,7 +5881,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Technical Operations Engineer",
@@ -4828,7 +5899,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Technical Operations Engineer, Middle East",
@@ -4844,7 +5917,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Research Scientist Intern - Human-Scale Mobility",
@@ -4860,39 +5935,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Application Security Engineer, X Money",
-   "company": "SpaceX",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
    ],
-   "near": true,
-   "aero_company": true
-  },
-  {
-   "title": "Application Security Engineer, X Money",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "fit": 10
   },
   {
    "title": "Application Security Engineer, X Money",
@@ -4908,7 +5955,45 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Application Security Engineer, X Money",
+   "company": "SpaceX",
+   "location": "Washington, DC",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Application Security Engineer, X Money",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Application Security Engineer, X Money",
@@ -4924,7 +6009,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Controls Engineer, Power Generation",
@@ -4940,7 +6027,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer",
@@ -4956,7 +6045,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Facilities Engineer, Mechanical (HVAC)",
@@ -4972,23 +6063,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Field Engineer, Commercial",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Field Engineer, Commercial",
@@ -5004,7 +6081,27 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Field Engineer, Commercial",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Fluids Engineer, Power Generation",
@@ -5020,7 +6117,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Hardware Reliability Engineer",
@@ -5037,7 +6138,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Manufacturing Engineer, PCBA (Starlink) - 2nd Shift",
@@ -5053,7 +6156,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Materials Engineer, Applications Engineering",
@@ -5069,7 +6176,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Battery (Starmind)",
@@ -5085,7 +6194,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mechanical Engineer, Compute & Packaging (Starmind)",
@@ -5101,23 +6212,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Mobile Android Engineer",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mobile Android Engineer",
@@ -5133,13 +6230,15 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
-   "title": "Mobile iOS Engineer",
+   "title": "Mobile Android Engineer",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -5149,7 +6248,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Mobile iOS Engineer",
@@ -5165,7 +6266,27 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Mobile iOS Engineer",
+   "company": "SpaceX",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Model Engineer, Post-Training & RL",
@@ -5181,7 +6302,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Model Engineer, RL Inference",
@@ -5197,7 +6320,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Model Engineer, RL Training Framework",
@@ -5213,7 +6338,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Model Engineer, Voice",
@@ -5229,7 +6356,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operation & Maintenance Engineer (Power Plant)",
@@ -5245,7 +6374,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operations Engineer, Construction & Site Efficiency",
@@ -5261,7 +6392,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Operations Engineer, Supercompute",
@@ -5277,7 +6410,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Power Generation Engineer",
@@ -5293,7 +6428,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Power System Engineer, Transmission & Distribution",
@@ -5309,55 +6446,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Security Engineer, GRC Federal Frameworks",
-   "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
    ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Security Engineer, GRC Federal Frameworks",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Security Engineer, GRC Federal Frameworks",
-   "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "fit": 5
   },
   {
    "title": "Security Engineer, GRC Federal Frameworks",
@@ -5373,13 +6466,15 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
-   "title": "Security Engineer, Kubernetes",
+   "title": "Security Engineer, GRC Federal Frameworks",
    "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -5389,7 +6484,45 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Security Engineer, GRC Federal Frameworks",
+   "company": "SpaceX",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Security Engineer, GRC Federal Frameworks",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer, Kubernetes",
@@ -5405,13 +6538,15 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer, Kubernetes",
    "company": "SpaceX",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -5420,8 +6555,10 @@
    "disciplines": [
     "Other engineering"
    ],
-   "near": true,
-   "aero_company": true
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer, Kubernetes",
@@ -5437,7 +6574,27 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Security Engineer, Kubernetes",
+   "company": "SpaceX",
+   "location": "Washington, DC",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Propulsion Engineer, GSE",
@@ -5453,7 +6610,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Forward Deployed Engineer, Production Technology",
@@ -5469,7 +6630,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Lab Assistant, EW",
@@ -5485,7 +6650,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 8
   },
   {
    "title": "Solutions Engineer, Federal \u2013 U.S. Army",
@@ -5501,7 +6670,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Solutions Engineer, Federal \u2013 U.S. Special Operations Command",
@@ -5517,7 +6688,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Robotics Intern - Mobile Manipulation",
@@ -5533,7 +6706,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
@@ -5549,7 +6724,11 @@
     "Research"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
   },
   {
    "title": "Mission Modeling Analyst New Grad",
@@ -5565,7 +6744,11 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
   },
   {
    "title": "Field Engineer, Enterprise",
@@ -5581,23 +6764,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "company": "SpaceX",
-   "location": "San Francisco, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
-   "posted": "2026-11-29",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Forward Deployed Engineer",
@@ -5613,7 +6782,27 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "SpaceX",
+   "location": "San Francisco, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+   "posted": "2026-11-29",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Forward Deployed Engineer - Public Sector",
@@ -5629,23 +6818,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
-  },
-  {
-   "title": "GTM Applications Engineer",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002",
-   "posted": "2026-11-29",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "GTM Applications Engineer",
@@ -5661,7 +6836,27 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "GTM Applications Engineer",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002",
+   "posted": "2026-11-29",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Automation & Controls Engineer (Starship)",
@@ -5677,7 +6872,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Construction Foreman, Instrumentation & Controls",
@@ -5693,7 +6892,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Wind tunnel & experimental aero"
+   ],
+   "fit": 8
   },
   {
    "title": "Construction Superintendent, Instrumentation & Controls",
@@ -5709,7 +6912,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Wind tunnel & experimental aero"
+   ],
+   "fit": 8
   },
   {
    "title": "Flight Reliability Engineer, System Safety (Starship)",
@@ -5726,7 +6933,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 7
   },
   {
    "title": "Propulsion Engineer (Raptor Components)",
@@ -5742,7 +6953,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
   },
   {
    "title": "Propulsion Engineer, Thermal & Fluid Analysis (Starship)",
@@ -5759,7 +6974,13 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion",
+    "Hydrodynamics & naval",
+    "CFD & analysis"
+   ],
+   "fit": 12
   },
   {
    "title": "Regulatory Affairs Engineer (Starship)",
@@ -5775,7 +6996,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 5
   },
   {
    "title": "Thermal Engineer, Thermal & Fluid Analysis (Starship)",
@@ -5791,7 +7016,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "CFD & analysis"
+   ],
+   "fit": 7
   },
   {
    "title": "Test and Launch Operations Engineer I - Vehicle",
@@ -5809,7 +7039,11 @@
     "Energy & robotics"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
   },
   {
    "title": "Mission Operations Engineer, Connected Warfare",
@@ -5825,7 +7059,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Systems Engineer, Quality",
@@ -5841,24 +7079,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
-  },
-  {
-   "title": "Systems Engineer, Space Imaging",
-   "company": "Anduril Industries",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
    ],
-   "near": false,
-   "aero_company": true
+   "fit": 5
   },
   {
    "title": "Systems Engineer, Space Imaging",
@@ -5875,7 +7100,32 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Systems Engineer, Space Imaging",
+   "company": "Anduril Industries",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
   },
   {
    "title": "Mission Operations Engineer (Product)",
@@ -5891,7 +7141,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Mission Operations Engineer (Program)",
@@ -5907,7 +7161,11 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
   },
   {
    "title": "Mission Operations Engineer (Platform)",
@@ -5923,7 +7181,11 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
   },
   {
    "title": "Solutions Engineer, Federal \u2013 Department of Homeland Security",
@@ -5939,7 +7201,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Solutions Engineer, Federal \u2013 Department of State, Canada and Latin America",
@@ -5955,7 +7219,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Solutions Engineer, Federal \u2013 U.S. Air Force",
@@ -5971,7 +7237,9 @@
     "Other engineering"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Robotics Audio DSP Engineer Intern",
@@ -5987,7 +7255,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
   },
   {
    "title": "Propulsion Analyst, Structures (Raptor)",
@@ -6004,7 +7274,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion",
+    "CFD & analysis"
+   ],
+   "fit": 9
   },
   {
    "title": "Security Engineer (Detection Engineering)",
@@ -6020,7 +7295,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Test Engineer (Falcon Test)",
@@ -6036,7 +7313,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "New Grad 2027 - Aerodynamics Engineer I",
@@ -6052,7 +7333,11 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Wind tunnel & experimental aero"
+   ],
+   "fit": 11
   },
   {
    "title": "New Grad 2027 - Certification Engineer I",
@@ -6068,7 +7353,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "New Grad 2027 - GNC Mission Design Engineer I",
@@ -6085,7 +7372,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
   },
   {
    "title": "New Grad 2027 - Mission Reliability Engineer I",
@@ -6101,7 +7392,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
   },
   {
    "title": "New Grad 2027 - NDE Engineer I",
@@ -6117,7 +7412,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "New Grad 2027 - Thermal Engineer I",
@@ -6133,7 +7430,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 5
   },
   {
    "title": "DSP Engineer (Platform)",
@@ -6149,7 +7450,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Autonomous Test Engineer - Advanced Effects",
@@ -6165,7 +7468,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "NPI Product Quality Engineer, Secure Communications",
@@ -6181,7 +7488,9 @@
     "Systems & test"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
   },
   {
    "title": "Technical Operations Engineer - Barracuda",
@@ -6197,7 +7506,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Quality Assurance Engineer",
@@ -6213,7 +7524,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Product Design Engineer (Early Career)",
@@ -6229,7 +7542,9 @@
     "Mechanical"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Junior CNC Operator, Composites",
@@ -6245,7 +7560,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
   },
   {
    "title": "Mechanical Engineer",
@@ -6261,7 +7580,9 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Robotics Intern",
@@ -6277,7 +7598,9 @@
     "Energy & robotics"
    ],
    "near": true,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 7
   },
   {
    "title": "Fire Protection Engineer",
@@ -6293,7 +7616,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Propulsion Engineer, Components Manufacturing Fabrication (Raptor)",
@@ -6310,7 +7635,12 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Propulsion",
+    "Manufacturing & composites"
+   ],
+   "fit": 9
   },
   {
    "title": "Spacecraft GNC Engineer I",
@@ -6326,7 +7656,9 @@
     "Aerospace"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 5
   },
   {
    "title": "Vehicle Fluids Engineer I",
@@ -6343,7 +7675,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 5
   },
   {
    "title": "Operations Engineer",
@@ -6359,7 +7695,9 @@
     "Other engineering"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Hardware Reliability Engineer, Battlespace Awareness",
@@ -6377,7 +7715,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
   },
   {
    "title": "Mechanical Engineer, Mechanisms & Vehicle Structures",
@@ -6394,7 +7734,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
   },
   {
    "title": "Manufacturing Engineer",
@@ -6410,7 +7754,11 @@
     "Mechanical"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
   },
   {
    "title": "Quality Engineer - QMS",
@@ -6426,7 +7774,9 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Build Engineer, Vehicle Integration & Test",
@@ -6443,7 +7793,11 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
   },
   {
    "title": "Vehicle Modeling and Analysis Engineer",
@@ -6459,7 +7813,9 @@
     "Energy & robotics"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Specialist, Integration/Test Engineering Intern",
@@ -6475,7 +7831,11 @@
     "Systems & test"
    ],
    "near": false,
-   "aero_company": true
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
   }
  ]
 }
