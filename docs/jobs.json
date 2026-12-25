@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T17:04+00:00",
- "count": 409,
+ "updated": "2026-12-25T17:06+00:00",
+ "count": 387,
  "sources": {
   "SpaceX": "ok: greenhouse/spacex",
   "Rocket Lab": "ok: greenhouse/rocketlab",
@@ -67,9 +67,28 @@
   "NASA Jet Propulsion Laboratory": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "GE Vernova": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Hendrick Motorsports": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "SimplifyJobs lists": "ok: 2399 active postings"
+  "SimplifyJobs lists": "ok: 2509 active postings"
  },
  "jobs": [
+  {
+   "title": "Space Systems Flight Safety Engineer, Re-Entry Vehicles",
+   "company": "Varda Space Industries",
+   "location": "El Segundo, California, United States",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8242981003?gh_jid=8242981003",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Aerospace",
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 5
+  },
   {
    "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
    "company": "SpaceX",
@@ -88,26 +107,6 @@
    "aero_company": true,
    "focus": [],
    "fit": 2
-  },
-  {
-   "title": "Sensor Development Test Engineer",
-   "company": "Vast",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/vast/jobs/4738576006?gh_jid=4738576006",
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-24",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Test engineering"
-   ],
-   "fit": 6
   },
   {
    "title": "Welding Engineer",
@@ -219,24 +218,6 @@
     "Test engineering"
    ],
    "fit": 10
-  },
-  {
-   "title": "X-BAT Engineering Avionics Intern",
-   "company": "Shield AI",
-   "location": "Dallas, TX",
-   "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-24",
-   "source": "Simplify list",
-   "type": "Internship",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 6
   },
   {
    "title": "Battery Responsible Engineer",
@@ -534,8 +515,8 @@
   {
    "title": "Research Scientist",
    "company": "Anduril Industries",
-   "location": "Huntsville, Alabama, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
+   "location": "Fort Collins, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22",
    "source": "company site",
@@ -554,8 +535,8 @@
   {
    "title": "Research Scientist",
    "company": "Anduril Industries",
-   "location": "Fort Collins, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334991007?gh_jid=5334991007",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334973007?gh_jid=5334973007",
    "posted": "2026-12-22",
    "first_seen": "2026-12-22",
    "source": "company site",
@@ -831,6 +812,24 @@
    "fit": 6
   },
   {
+   "title": "BAW Filter Design Engineer (Starlink/Akoustis)",
+   "company": "SpaceX",
+   "location": "Bastrop, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8967719002?gh_jid=8967719002",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-22",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
    "title": "Scientific Instrumentation Engineer",
    "company": "Woods Hole Oceanographic Institution",
    "location": "Woods Hole, Falmouth, MA",
@@ -849,26 +848,6 @@
     "Wind tunnel & experimental aero"
    ],
    "fit": 6
-  },
-  {
-   "title": "Spacecraft Propulsion Components Engineer I",
-   "company": "Rocket Lab",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8058075003",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-22",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Propulsion"
-   ],
-   "fit": 10
   },
   {
    "title": "Process Engineer, Industrial Water Treatment (Starship)",
@@ -1252,27 +1231,6 @@
    "fit": 6
   },
   {
-   "title": "Hardware Test Engineer (Starlink)",
-   "company": "SpaceX",
-   "location": "Redmond, WA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002",
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-21",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Test engineering"
-   ],
-   "fit": 6
-  },
-  {
    "title": "Manufacturing Engineer",
    "company": "Anduril Industries",
    "location": "Waltham, Massachusetts, United States",
@@ -1429,25 +1387,6 @@
     "Test engineering"
    ],
    "fit": 7
-  },
-  {
-   "title": "Spacecraft Systems Flight Safety Engineer, Re-Entry Vehicles",
-   "company": "Varda Space Industries",
-   "location": "El Segundo, California, United States",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8239291003?gh_jid=8239291003",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Energy & robotics"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 5
   },
   {
    "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
@@ -2063,8 +2002,8 @@
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
    "company": "SpaceX",
-   "location": "McGregor, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
+   "location": "Bastrop, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987178002?gh_jid=8987178002",
    "posted": "2026-12-16",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2081,8 +2020,8 @@
   {
    "title": "Operations Engineer, EHS Communications & Engagement",
    "company": "SpaceX",
-   "location": "Bastrop, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8987178002?gh_jid=8987178002",
+   "location": "McGregor, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002",
    "posted": "2026-12-16",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2561,8 +2500,8 @@
   {
    "title": "System Safety Engineer",
    "company": "Anduril Industries",
-   "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
+   "location": "Mountain View, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
    "posted": "2026-12-15",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -2579,8 +2518,8 @@
   {
    "title": "System Safety Engineer",
    "company": "Anduril Industries",
-   "location": "Mountain View, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
+   "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
    "posted": "2026-12-15",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -4812,24 +4751,6 @@
    "fit": 7
   },
   {
-   "title": "Integration Build Engineer",
-   "company": "Vast",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/vast/jobs/4731819006?gh_jid=4731819006",
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
    "title": "Mechanical Engineer, Aircraft",
    "company": "Anduril Industries",
    "location": "Costa Mesa, California, United States",
@@ -5211,8 +5132,8 @@
   {
    "title": "Product Sourcing Engineer, Mechanical",
    "company": "Anduril Industries",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
+   "location": "Waltham, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007",
    "posted": "2026-12-04",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -5229,8 +5150,8 @@
   {
    "title": "Product Sourcing Engineer, Mechanical",
    "company": "Anduril Industries",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007",
    "posted": "2026-12-04",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6359,8 +6280,8 @@
   {
    "title": "Field Engineer, Commercial",
    "company": "SpaceX",
-   "location": "San Francisco, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8961498002?gh_jid=8961498002",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6377,8 +6298,8 @@
   {
    "title": "Field Engineer, Commercial",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002",
+   "location": "San Francisco, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8961498002?gh_jid=8961498002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6508,8 +6429,8 @@
   {
    "title": "Mobile Android Engineer",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+   "location": "Palo Alto, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6526,8 +6447,8 @@
   {
    "title": "Mobile Android Engineer",
    "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
    "posted": "2026-11-30",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -6762,24 +6683,6 @@
   {
    "title": "Security Engineer, GRC Federal Frameworks",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Security Engineer, GRC Federal Frameworks",
-   "company": "SpaceX",
    "location": "Palo Alto, CA",
    "url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002",
    "posted": "2026-11-30",
@@ -6812,6 +6715,60 @@
    "aero_company": true,
    "focus": [],
    "fit": 3
+  },
+  {
+   "title": "Security Engineer, GRC Federal Frameworks",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Security Engineer, Kubernetes",
+   "company": "SpaceX",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Security Engineer, Kubernetes",
+   "company": "SpaceX",
+   "location": "Austin, TX",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-20",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
   },
   {
    "title": "Security Engineer, Kubernetes",
@@ -6848,42 +6805,6 @@
    "aero_company": true,
    "focus": [],
    "fit": 3
-  },
-  {
-   "title": "Security Engineer, Kubernetes",
-   "company": "SpaceX",
-   "location": "Austin, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Security Engineer, Kubernetes",
-   "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002",
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
   },
   {
    "title": "Propulsion Engineer, GSE",
@@ -7060,8 +6981,8 @@
   {
    "title": "Forward Deployed Engineer",
    "company": "SpaceX",
-   "location": "San Francisco, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
    "posted": "2026-11-29",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -7078,8 +6999,8 @@
   {
    "title": "Forward Deployed Engineer",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
+   "location": "San Francisco, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
    "posted": "2026-11-29",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -7114,8 +7035,8 @@
   {
    "title": "GTM Applications Engineer",
    "company": "SpaceX",
-   "location": "New York City, NY",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002",
+   "location": "San Francisco, CA",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002",
    "posted": "2026-11-29",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -7132,8 +7053,8 @@
   {
    "title": "GTM Applications Engineer",
    "company": "SpaceX",
-   "location": "San Francisco, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002",
    "posted": "2026-11-29",
    "first_seen": "2026-12-20",
    "source": "company site",
@@ -7539,349 +7460,6 @@
    "aero_company": true,
    "focus": [],
    "fit": 6
-  },
-  {
-   "title": "Propulsion Analyst, Structures (Raptor)",
-   "company": "SpaceX",
-   "location": "Hawthorne, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8961622002?gh_jid=8961622002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Propulsion",
-    "CFD & analysis"
-   ],
-   "fit": 9
-  },
-  {
-   "title": "Security Engineer (Detection Engineering)",
-   "company": "SpaceX",
-   "location": "Palo Alto, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8959556002?gh_jid=8959556002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Test Engineer (Falcon Test)",
-   "company": "SpaceX",
-   "location": "McGregor, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8951723002?gh_jid=8951723002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Test engineering"
-   ],
-   "fit": 6
-  },
-  {
-   "title": "New Grad 2027 - Aerodynamics Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Wind tunnel & experimental aero"
-   ],
-   "fit": 11
-  },
-  {
-   "title": "New Grad 2027 - Certification Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8960850002?gh_jid=8960850002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "New Grad 2027 - GNC Mission Design Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8957609002?gh_jid=8957609002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 6
-  },
-  {
-   "title": "New Grad 2027 - Mission Reliability Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 6
-  },
-  {
-   "title": "New Grad 2027 - NDE Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8960741002?gh_jid=8960741002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "New Grad 2027 - Thermal Engineer I",
-   "company": "Relativity Space",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/relativity/jobs/8957614002?gh_jid=8957614002",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "CFD & analysis"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "DSP Engineer (Platform)",
-   "company": "Northwood Space",
-   "location": "Torrance, CA",
-   "url": "https://jobs.ashbyhq.com/northwoodspace/135405b4-f27a-42ef-8206-89caef240496",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Autonomous Test Engineer - Advanced Effects",
-   "company": "Anduril Industries",
-   "location": "Dallas, Texas, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Test engineering"
-   ],
-   "fit": 6
-  },
-  {
-   "title": "NPI Product Quality Engineer, Secure Communications",
-   "company": "Anduril Industries",
-   "location": "Reston, Virginia, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308547007?gh_jid=5308547007",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "Technical Operations Engineer - Barracuda",
-   "company": "Anduril Industries",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298680007?gh_jid=5298680007",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Quality Assurance Engineer",
-   "company": "Saronic",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/saronic/1ef2c166-09df-4eaf-9070-b41fe271e5b5",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Product Design Engineer (Early Career)",
-   "company": "Skydio",
-   "location": "San Mateo, California, United States (Remote)",
-   "url": "https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 4
-  },
-  {
-   "title": "Junior CNC Operator, Composites",
-   "company": "BETA Technologies",
-   "location": "South Burlington, Vermont, United States",
-   "url": "https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4465283009",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Manufacturing & composites"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "Mechanical Engineer",
-   "company": "Commonwealth Fusion Systems",
-   "location": "Devens, MA",
-   "url": "https://jobs.lever.co/cfsenergy/fd494c2f-f580-41df-8944-3d8083fb8569",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Robotics Intern",
-   "company": "Johns Hopkins Applied Physics Laboratory",
-   "location": "Laurel, MD",
-   "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us",
-   "posted": "2026-11-24",
-   "first_seen": "2026-12-20",
-   "source": "Simplify list",
-   "type": "Internship",
-   "entry": false,
-   "disciplines": [
-    "Energy & robotics"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 7
   }
  ]
 }
