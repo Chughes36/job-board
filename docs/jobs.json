@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T17:06+00:00",
- "count": 387,
+ "updated": "2026-12-26T16:03+00:00",
+ "count": 543,
  "sources": {
   "SpaceX": "ok: greenhouse/spacex",
   "Rocket Lab": "ok: greenhouse/rocketlab",
@@ -61,15 +61,3403 @@
   "Blue Origin": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Boeing": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Northrop Grumman": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "RTX (Raytheon, Pratt & Whitney, Collins)": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "Leidos": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
+  "RTX (Raytheon, Pratt & Whitney, Collins)": "ok: workday",
+  "Leidos": "ok: workday",
   "GE Aerospace": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "NASA Jet Propulsion Laboratory": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "GE Vernova": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
   "Hendrick Motorsports": "failed: workday (HTTPError: HTTP Error 429: Too Many Requests)",
-  "SimplifyJobs lists": "ok: 2509 active postings"
+  "SimplifyJobs lists": "ok: 3067 active postings"
  },
  "jobs": [
+  {
+   "title": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab",
+    "Hydrodynamics & naval"
+   ],
+   "fit": 13
+  },
+  {
+   "title": "Summer Research Program Intern - Systems & Architectures, Group",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Student Technical Assistant Intern - Computational Scientist/Engineer",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab",
+    "CFD & analysis"
+   ],
+   "fit": 12
+  },
+  {
+   "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Summer Research Program Intern - Multiple Teams",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Research Program Intern - Multiple Teams",
+   "company": "MIT Lincoln Laboratory",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Hardware Engineering Intern",
+   "company": "Redwire",
+   "location": "Marlborough, MA",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Information Technology Integration Engineer Intern",
+   "company": "Kimball International",
+   "location": "Jasper, IN",
+   "url": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Test Engineering Intern",
+   "company": "Hubbell",
+   "location": "St. Louis, MO",
+   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Engineering Intern",
+   "company": "Huntington Ingalls Industries",
+   "location": "Syracuse, NY",
+   "url": "https://jobs.hii-tsd.com/job/Syracuse,-NY-Engineering-Intern-New/1428177600/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Robotic Manipulation and Control of Deformable Objects Intern",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Research Intern - Time Series Foundation Models",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/80ae6e18-794e-84f3-561f-876b68fe48f7/apply",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Robotic Disassembly Intern - Robotic Disassembly",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/bff24001-5489-2b5f-fff3-87abfad75207/apply",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Robotic Disassembly Intern",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/fbb68320-9404-02cb-bbfd-1179523e2346/apply",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 6
+  },
+  {
+   "title": "Audio Research Intern - Multiple Teams",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Systems Engineer 1 - Navy Training Systems",
+   "company": "Huntington Ingalls Industries",
+   "location": "Virginia Beach, VA",
+   "url": "https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors",
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Research Engineer Intern - Technical, Advanced Technology Labs",
+   "company": "Lockheed Martin",
+   "location": "Eagan, MN",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Engineering Intern - RMS Core",
+   "company": "Lockheed Martin",
+   "location": "Mt Laurel Township, NJ",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 7
+  },
+  {
+   "title": "Systems Engineer Intern - Integration & Test, RMS Core",
+   "company": "Lockheed Martin",
+   "location": "Moorestown, NJ",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Conceptual design & systems"
+   ],
+   "fit": 13
+  },
+  {
+   "title": "Associate Systems Integration Engineer",
+   "company": "Lockheed Martin",
+   "location": "Grand Prairie, TX",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828960",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Systems Integration and Test Engineer",
+   "company": "Lockheed Martin",
+   "location": "Grand Prairie, TX",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476323616",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Systems Integration/Test Engineer",
+   "company": "Lockheed Martin",
+   "location": "Camden, AR",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478385026",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Component Engineer Associate Early Career - Space",
+   "company": "Lockheed Martin",
+   "location": "Littleton, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477853198",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 5
+  },
+  {
+   "title": "Sustainment Engineer",
+   "company": "Lockheed Martin",
+   "location": "Owego, NY",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476188280",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Entry-Level Test Engineer - Missile/Sensor Systems",
+   "company": "Lockheed Martin",
+   "location": "Orlando, FL",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477565007",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Component Engineer Associate",
+   "company": "Lockheed Martin",
+   "location": "Orlando, FL",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477701621",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "System Integration and Test Associate Engineer",
+   "company": "Lockheed Martin",
+   "location": "Orlando, FL",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477828957",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Systems Integration & Test Engineer",
+   "company": "Lockheed Martin",
+   "location": "Chelmsford, MA",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477757847",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Hardware Engineer Associate",
+   "company": "Lockheed Martin",
+   "location": "Hanover, MD",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477933319",
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
+  },
+  {
+   "title": "Computational Fluid Dynamics Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Computational-Fluid-Dynamics-Engineer_R-00199676",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "High Speed Systems Engineer",
+   "company": "Leidos",
+   "location": "6 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/High-Speed-Systems-Engineer_R-00199903",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Middleware Integration & Test Engineer",
+   "company": "Leidos",
+   "location": "6314 Remote/Teleworker US",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Middleware-Integration---Test-Engineer_R-00199936-1",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Radiation Effects Engineer I (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Radiation-Effects-Engineer-I--Onsite-_01886495",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "MRO Production Engineer",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "CN-SN-XIAN-28 ~ 28 Xini Boulevard ~ XINI, Zone B",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/CN-SN-XIAN-28--28-Xini-Boulevard--XINI-Zone-B/MRO-Production-Engineer_01895884",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Test Automation Engineer",
+   "company": "Leidos",
+   "location": "6314 Remote/Teleworker US",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Test-Automation-Engineer_R-00199842",
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Material Verification Engineer (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-AZ-MARANA-GXO-CUST ~ 10070 North Clark Farms Blvd ~ GXO (External Site)",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-MARANA-GXO-CUST--10070-North-Clark-Farms-Blvd--GXO-External-Site/Material-Verification-Engineer--Onsite-_01895505",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Program Supplier Assurance Engineer in PA",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-PA-CHAMBERSBURG-4750-CUST ~ 4750 Technology Ave ~ TECHNOLOGY (External Site)",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-PA-CHAMBERSBURG-4750-CUST--4750-Technology-Ave--TECHNOLOGY-External-Site/Program-Supplier-Assurance-Engineer-in-PA_01895670",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Section Leader - Mechanical Engineering",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MA-TEWKSBURY-TB1 ~ 50 Apple Hill Dr ~ ASSABET BLDG",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Section-Leader---Mechanical-Engineering_01895967",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Test Development Engineer",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "2 Locations",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/Glenrothes-Fife/Test-Development-Engineer_01860444",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "COMSEC Engineer",
+   "company": "Leidos",
+   "location": "Bluemont, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bluemont-VA/COMSEC-Engineer_R-00199664",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Quality Engineer-Weekend Shift",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Quality-Engineer-Weekend-Shift_R-00199811",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Project Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Project-Engineer_R-00199711",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Reliability, Maintainability and Availability (RMA) Engineer",
+   "company": "Leidos",
+   "location": "Gaithersburg, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Gaithersburg-MD/Reliability--Maintainability-and-Availability--RMA--Engineer_R-00197358",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Industrial & Manufacturing Engineer I (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Industrial---Manufacturing-Engineer-I--Onsite-_01895574",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Material Verification Engineer I (onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-AZ-MARANA-GXO-CUST ~ 10070 North Clark Farms Blvd ~ GXO (External Site)",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-MARANA-GXO-CUST--10070-North-Clark-Farms-Blvd--GXO-External-Site/Material-Verification-Engineer-I--onsite-_01895501",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Missile Systems Engineer Intern",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 9
+  },
+  {
+   "title": "Junior Systems Engineer \u2013 Reliability & Mission Assurance",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Junior-Systems-Engineer---Reliability---Mission-Assurance_R-00199719",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Tool Design Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Tool-Design-Engineer_R-00199548",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Hardware Engineer",
+   "company": "Leidos",
+   "location": "Dayton, OH",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Dayton-OH/Hardware-Engineer_R-00199670",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "MFA Security Engineer",
+   "company": "Leidos",
+   "location": "Lorton, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Lorton-VA/MFA-Security-Engineer_R-00199660",
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Additive Manufacturing Process Engineer I",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-CT-EAST HARTFORD-RTRC H ~ 411 Silver Ln ~ RTRC H",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-RTRC-H--411-Silver-Ln--RTRC-H/Additive-Manufacturing-Process-Engineer-I_01895403",
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Program Quality Engineer onsite with 50% travel",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-AZ-TUCSON-M10 ~ 3360 E Hemisphere Loop ~ BLDG M10",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Program-Quality-Engineer-onsite-with-50--travel_01894794",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Engineering Project Assistant (EPA) (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MN-BURNSVILLE-NORTH ~ 2900 County Rd 42 W ~ NORTH BLDG",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MN-BURNSVILLE-NORTH--2900-County-Rd-42-W--NORTH-BLDG/Engineering-Project-Assistant--EPA---Onsite-_01895554-1",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Design Engineer I - Traffic Control/Permitting (New Grads Welcome!)",
+   "company": "Leidos",
+   "location": "7 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Airbreathing Hypersonic Propulsion IPT Leader",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Airbreathing-Hypersonic-Propulsion-IPT-Leader_R-00199565",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Propulsion"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Quality Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Quality-Engineer_R-00198621",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "3 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Egg-Harbor-Township-NJ/Test-Engineer_R-00199554",
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Mechanical Engineer \u2013 P2",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "4 Locations",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Mechanical-Engineer---P2_01893069",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Program Supplier Assurance Engineer",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MA-WOBURN-WB1 ~ 235 Presidential Way ~ SPENCER BLDG",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Program-Supplier-Assurance-Engineer_01895394",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Manufacturing Engineer I",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-CA-GOLETA-B03 ~ 75 Coromar Dr ~ BLDG B03",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-GOLETA-B03--75-Coromar-Dr--BLDG-B03/Manufacturing-Engineer-I_01895443",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Early Career Air Defense Systems Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Mid-Level Air Defense Systems Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mid-Level-Air-Defense-Systems-Engineer_R-00199485",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Program Quality Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Program-Quality-Engineer_R-00199281",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "6 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Gaithersburg-MD/Test-Engineer_R-00199465",
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Manufacturing Engineer-Weekend Shift",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Engineer-Weekend-Shift_R-00199363",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Mechanical Cable Designer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Cable-Designer_R-00198857",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Solution Train Engineer",
+   "company": "Leidos",
+   "location": "6 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Gaithersburg-MD/Solution-Train-Engineer_R-00199333",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "SME NAVY Nuclear/Multimedia Designer / Graphic Artist",
+   "company": "Leidos",
+   "location": "Goose Creek, SC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Goose-Creek-SC/SME-NAVY-Nuclear-Multimedia-Designer---Graphic-Artist_R-00199361",
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Mechanical Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Engineer_R-00199167",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "Camp Springs, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Camp-Springs-MD/Test-Engineer_R-00199123",
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Computer Systems Engineer",
+   "company": "Aero Simulation",
+   "location": "Tampa, FL",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3912274",
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Dynamics and Controls Engineer (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-IL-ROCKFORD-P6 ~ 4747 Harrison Ave ~ 4747 HARRISON AVE-P6",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IL-ROCKFORD-P6--4747-Harrison-Ave--4747-HARRISON-AVE-P6/Dynamics-and-Controls-Engineer--Onsite-_01893907",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Integration and Test Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Integration-and-Test-Engineer_R-00198431",
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Automation and Orchestration Engineer",
+   "company": "Leidos",
+   "location": "6314 Remote/Teleworker US",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/6314-RemoteTeleworker-US/Automation-and-Orchestration-Engineer_R-00197713-1",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Automation and Orchestration Engineer",
+   "company": "Leidos",
+   "location": "Norfolk, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Norfolk-VA/Automation-and-Orchestration-Engineer_R-00197698",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "Long Beach, MS",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Long-Beach-MS/Manufacturing-Engineer_R-00198935",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Mechanical Engineer - CM & TEMPALT",
+   "company": "Leidos",
+   "location": "San Diego, CA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/San-Diego-CA/Mechanical-Engineer---CM---TEMPALT_R-00198921",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "CNC Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "Chantilly, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/CNC-Manufacturing-Engineer_R-00198875",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Computer Systems Engineer - Maritime",
+   "company": "Aero Simulation",
+   "location": "Orlando, FL",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722176",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "Conceptual design & systems"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Systems Engineer - Maritime",
+   "company": "Aero Simulation",
+   "location": "Orlando, FL",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722001",
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-26",
+   "source": "Simplify list",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval",
+    "Conceptual design & systems"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Power Delivery Engineering Intern",
+   "company": "Leidos",
+   "location": "Richmond, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Richmond-VA/Power-Delivery-Engineering-Intern_R-00198293",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Internship",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 7
+  },
+  {
+   "title": "Mechanical Test Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Test-Engineer_R-00195888",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Drafter - Civil/Structural Designer - Substation",
+   "company": "Leidos",
+   "location": "Calgary, Alberta",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Calgary-Alberta/Drafter---Civil-Structural-Designer---Substation_R-00198850",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "EGSE and System Integration SME",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/EGSE-and-System-Integration-SME_R-00198839",
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Air-Launch Weapon Engineer",
+   "company": "Leidos",
+   "location": "Chantilly, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/Air-Launch-Weapon-Engineer_R-00197061",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Junior System Safety Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Junior-System-Safety-Engineer_R-00198695",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Junior Missile System Safety Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Junior-Missile-System-Safety-Engineer_R-00198692",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "System Engineer \u2013 mid level",
+   "company": "Leidos",
+   "location": "Long Beach, MS",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Long-Beach-MS/System-Engineer---mid-level_R-00197300",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Automation Test Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Fairmont-WV/Automation-Test-Engineer_R-00198751",
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Mechanical Engineer \u2013 P2",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-RI-PORTSMOUTH-PS1 ~ 1847 W Main Rd ~ NIMITZ BLDG",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Mechanical-Engineer---P2_01893071",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "TPS Systems Test Engineer",
+   "company": "Leidos",
+   "location": "Washington, DC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Washington-DC/TPS-Systems-Test-Engineer_R-00190571",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "MDS Systems Test Engineer",
+   "company": "Leidos",
+   "location": "Washington, DC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Washington-DC/MDS-Systems-Test-Engineer_R-00194971",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Solar Technology and Energy Consultant - Any Level",
+   "company": "Leidos",
+   "location": "Denver, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Denver-CO/Solar-Technology-and-Energy-Consultant_R-00195339",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "ECLSS Hardware Development Engineer",
+   "company": "Leidos",
+   "location": "Webster, TX",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Webster-TX/ECLSS-Hardware-Development-Engineer_R-00196014",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Fire Protection Engineer",
+   "company": "Leidos",
+   "location": "6 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Remote-US/Fire-Protection-Engineer_R-00196316",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Associate Relay Settings Engineer",
+   "company": "Leidos",
+   "location": "Framingham, MA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Framingham-MA/Associate-Relay-Settings-Engineer_R-00191869",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Design Engineer I - Reno, NV (New Grads Welcome!)",
+   "company": "Leidos",
+   "location": "Reno, NV",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Reno-NV/Design-Engineer-I---Reno--NV--New-Grads-Welcome--_R-00198453",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Project Engineer - Gas Facility Design",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Centennial-CO/Project-Engineer---Gas-Facility-Design_R-00198186",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Countermeasures Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chambersburg-PA/Countermeasures-Engineer_R-00194233-1",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "Colorado Springs, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/Manufacturing-Engineer_R-00197684",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Quality Engineer",
+   "company": "Leidos",
+   "location": "Colorado Springs, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/Quality-Engineer_R-00195261",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Quality Engineer Weekend Shift",
+   "company": "Leidos",
+   "location": "Colorado Springs, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/Quality-Engineer-Weekend-Shift_R-00195114",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Quality Engineer 2nd Shift",
+   "company": "Leidos",
+   "location": "Colorado Springs, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/Quality-Engineer-2nd-Shift_R-00195124",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "DevSec/Ops Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Rockville-MD/DevSec-Ops-Engineer_R-00186141",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Operating Systems Test Engineer",
+   "company": "Leidos",
+   "location": "Orlando, FL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Orlando-FL/Operating-Systems-Test-Engineer_R-00194863",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Voice and Hardware Systems Engineer - TS/SCI with Poly",
+   "company": "Leidos",
+   "location": "Colorado Springs, CO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Colorado-Springs-CO/Voice-and-Hardware-Systems-Engineer---TS-SCI-with-Poly_R-00193132",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Engineer_R-00193843-1",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Aerospace Engineer",
+   "company": "Leidos",
+   "location": "Chantilly, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/Aerospace-Engineer_R-00197672",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 5
+  },
+  {
+   "title": "Aerospace Flight Dynamics Simulation Eng",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Aerospace-Flight-Dynamics-Simulation-Eng_R-00197302",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 4
+  },
+  {
+   "title": "Satellite Communications Engineer",
+   "company": "Leidos",
+   "location": "Chantilly, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/Satellite-Communications-Engineer_R-00197056",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Junior Mechanical Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Junior-Mechanical-Engineer_R-00198190",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Mechanical Design Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Design-Engineer_R-00197228",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "WFOV Test Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/WFOV-Test-Engineer_R-00198241",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Systems Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Systems-Engineer_R-00194175",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Robotics Navigation Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Robotics-Navigation-Engineer_R-00198066",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Engineer_R-00197018",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "IFPC Engineering Liaison to Production Team",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/R-00195703-IFPC-Engineering-Liaison-to-Production-Team_R-00197588",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Early-Career Missile Systems Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Early-Career-Missile-Systems-Engineer_R-00198358",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Production Engineer",
+   "company": "Leidos",
+   "location": "Bridgewater, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bridgewater-VA/Production-Engineer_R-00194910",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Model-Based Systems Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Model-Based-Systems-Engineer_R-00198162-1",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Hypersonics Design Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Hypersonics-Design-Engineer_R-00192645",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Aerospace",
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Manufacturing Engineer",
+   "company": "Leidos",
+   "location": "Iuka, MS",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Iuka-MS/Manufacturing-Engineer_R-00197420",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Manufacturing & composites"
+   ],
+   "fit": 4
+  },
+  {
+   "title": "Systems Engineer",
+   "company": "Leidos",
+   "location": "Wharton, NJ",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wharton-NJ/Systems-Engineer_R-00192384",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Mechanical Modeling Engineer",
+   "company": "Leidos",
+   "location": "Dayton, OH",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Dayton-OH/Mechanical-Modeling-Engineer_R-00193882",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "IFPC Mechanical Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/IFPC-Mechanical-Engineer_R-00196676",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Industrial Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Industrial-Engineer_R-00198049",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Mechanical Engineer",
+   "company": "Leidos",
+   "location": "Lynnwood, WA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Lynnwood-WA/Mechanical-Engineer_R-00193518",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Mechanical Engineer",
+   "company": "Leidos",
+   "location": "Wharton, NJ",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wharton-NJ/Mechanical-Engineer_R-00198135",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "\u200b\u200bMechanical / Cable Designer\u200b",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/XMLNAME---Mechanical---Cable-Designer-_R-00193800",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Mechanical Engineer Environmental Test Lab",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Mechanical-Engineer-Environmental-Test-Lab_R-00197158",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Research",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Research",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Research & lab"
+   ],
+   "fit": 12
+  },
+  {
+   "title": "Chemical Engineer",
+   "company": "Leidos",
+   "location": "Wharton, NJ",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wharton-NJ/Chemical-Engineer_R-00198566",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Industrial Design Engineer",
+   "company": "Leidos",
+   "location": "Wharton, NJ",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Wharton-NJ/Industrial-Design-Engineer_R-00198567",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Marine Engineering Designer, Small Craft",
+   "company": "Leidos",
+   "location": "Chesapeake, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chesapeake-VA/Marine-Engineering-Designer--Small-Craft_R-00196338",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Hydrodynamics & naval"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Electro-Mechanical Technologist",
+   "company": "Leidos",
+   "location": "Lynnwood, WA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Lynnwood-WA/Electro-Mechanical-Technologist_R-00194299",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Transmission Line Engineer",
+   "company": "Leidos",
+   "location": "Charlotte, NC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Charlotte-NC/Transmission-Line-Engineer_R-00182129",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Transmission Line Engineer",
+   "company": "Leidos",
+   "location": "Orlando, FL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Orlando-FL/Transmission-Line-Engineer_R-00191784",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Transmission Line Engineer",
+   "company": "Leidos",
+   "location": "15 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Framingham-MA/Transmission-Line-Engineer_R-00198368",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Pulsed Power Engineer",
+   "company": "Leidos",
+   "location": "Albuquerque, NM",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Albuquerque-NM/Pulsed-Power-Engineer_R-00198012",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "Washington, DC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Washington-DC/Test-Engineer_R-00192383",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "Shiloh, IL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Shiloh-IL/Test-Engineer_R-00198452",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Test Engineer",
+   "company": "Leidos",
+   "location": "Bethesda, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Test-Engineer_R-00174222",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "GEOINT Systems Test Engineer",
+   "company": "Leidos",
+   "location": "Washington, DC",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Washington-DC/GEOINT-Systems-Test-Engineer_R-00189310",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Test Engineer SME",
+   "company": "Leidos",
+   "location": "Bethesda, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Test-Engineer-SME_R-00174234",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Systems Test Engineer",
+   "company": "Leidos",
+   "location": "Odenton, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Odenton-MD/Systems-Test-Engineer_R-00188090",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "Manufacturing Test Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Manufacturing-Test-Engineer_R-00195897",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Junior Manual Test Engineer",
+   "company": "Leidos",
+   "location": "Annapolis Junction, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Annapolis-Junction-MD/Junior-Manual-Test-Engineer_R-00180257",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Mid-Level Test Engineer",
+   "company": "Leidos",
+   "location": "6 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Gaithersburg-MD/Mid-Level-Test-Engineer_R-00194560",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Code Development & Testing Engineer",
+   "company": "Leidos",
+   "location": "Orlando, FL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Orlando-FL/Code-Development---Testing-Engineer_R-00195128",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Systems Integration and Test Engineer",
+   "company": "Leidos",
+   "location": "Atlantic City, NJ",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Atlantic-City-NJ/Systems-Integration-and-Test-Engineer_R-00194151",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Test and Evaluation Engineer",
+   "company": "Leidos",
+   "location": "St. Louis, MO",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/St-Louis-MO/Test-and-Evaluation-Engineer_R-00195130",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Test and Integration Engineer",
+   "company": "Leidos",
+   "location": "Poulsbo, WA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Poulsbo-WA/Test-and-Integration-Engineer_R-00198150",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Production Control ECO & MRP Analyst\u2013 Integration & Test Facility",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Production-Control-ECO---MRP-Analyst--Integration---Test-Facility_R-00196891",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Manufacturing & composites"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Integration Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Integration-Engineer_R-00195900",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Junior Integration Engineer",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Junior-Integration-Engineer_R-00195899",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Systems Integration Engineer",
+   "company": "Leidos",
+   "location": "Gaithersburg, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Gaithersburg-MD/Systems-Integration-Engineer_R-00192512",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Logistics and Sustainment Systems Engineer",
+   "company": "Leidos",
+   "location": "Dayton, OH",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Dayton-OH/Logistics-and-Sustainment-Systems-Engineer_R-00197472",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Field Engineer",
+   "company": "Leidos",
+   "location": "Pascagoula, MS",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Pascagoula-MS/Field-Engineer_R-00198490",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Entry Level Avionics Engineer - Hypersonics",
+   "company": "Leidos",
+   "location": "Huntsville, AL",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Entry-Level-Avionics-Engineer---Hypersonics_R-00194083",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Aerospace"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Junior Systems Engineer",
+   "company": "Leidos",
+   "location": "Odenton, MD",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Odenton-MD/Junior-Systems-Engineer_R-00193784",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "NOC Engineer",
+   "company": "Leidos",
+   "location": "Chantilly, VA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/NOC-Engineer_R-00189577",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Distribution Design Engineer",
+   "company": "Leidos",
+   "location": "Lubbock, TX",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Lubbock-TX/Distribution-Design-Engineer_R-00198244",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Scientist I - Inhalation Toxicologist Research Scientist",
+   "company": "Leidos",
+   "location": "Dayton, OH",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Dayton-OH/Scientist-I---Inhalation-Toxicologist-Research-Scientist_R-00181652",
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Research",
+   "entry": true,
+   "disciplines": [
+    "Research"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Research & lab"
+   ],
+   "fit": 9
+  },
+  {
+   "title": "System Engineer - Windows | 6-month Fixed Term Contract",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Canberra-Australian-Capital-Territory-Australia/System-Engineer---Windows_R-00191481",
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Energy & robotics"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "SAP BTP Integration Suite Developer (Remote)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-TX-REMOTE",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/SAP-BTP-Integration-Suite-Developer--Remote-_01857907",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Systems Engineering I - Onsite",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Systems-Engineering-I---Onsite_01872131",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Test Engineering Analysis Engineer I (Onsite)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Conversion--Test-Engineering-Analysis-Engineer-I--Onsite-_01865661-1",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 7
+  },
+  {
+   "title": "SAP BTP Integration Suite Developer (Remote)",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-NC-REMOTE",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-NC-REMOTE/SAP-BTP-Integration-Suite-Developer--Remote-_01857905",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": true,
+   "aero_company": true,
+   "focus": [],
+   "fit": 3
+  },
+  {
+   "title": "Thermal Analyst I- Huntsville, AL",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-AL-HUNTSVILLE-315 ~ 315 Bob Heath Dr ~ BOB HEATH",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/Thermal-Analyst-I--Huntsville--AL_01887170",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Mechanical"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "CFD & analysis"
+   ],
+   "fit": 5
+  },
+  {
+   "title": "Systems Engineer I - Integration & Test- Onsite",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I---Integration---Test--Onsite_01880788",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering",
+    "Conceptual design & systems"
+   ],
+   "fit": 10
+  },
+  {
+   "title": "Systems Engineer I- Onsite",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I--Onsite_01880796",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Systems Engineer I - Lifecycle Engineering- Onsite",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-MA-TEWKSBURY-TB3 ~ 50 Apple Hill Dr ~ CONCORD BLDG, Tewksbury Tb3 300 Concord",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I---Lifecycle-Engineering--Onsite_01880783",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Flight Controls Systems Engineer I - Onsite",
+   "company": "RTX (Raytheon, Pratt & Whitney, Collins)",
+   "location": "US-IA-CEDAR RAPIDS-193 ~ 1120 Collins Rd NE ~ BLDG193",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Controls-Systems-Engineer-I---Onsite_01871089",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": true,
+   "disciplines": [
+    "Aerospace",
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Conceptual design & systems"
+   ],
+   "fit": 8
+  },
+  {
+   "title": "Expression of Interest - Test Engineers - TSPV",
+   "company": "Leidos",
+   "location": "3 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Scoresby-Victoria-Australia/Test-Engineer-TSPV_R-00154669",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Systems & test"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [
+    "Test engineering"
+   ],
+   "fit": 6
+  },
+  {
+   "title": "Modern Workplace & Endpoint Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Canberra-Australian-Capital-Territory-Australia/Modern-Workplace---Endpoint-Engineer_R-00197429",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
+  {
+   "title": "Active Directory Engineer",
+   "company": "Leidos",
+   "location": "2 Locations",
+   "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Canberra-Australian-Capital-Territory-Australia/Active-Directory-Engineer_R-00191223",
+   "posted": "2026-11-26",
+   "first_seen": "2026-12-26",
+   "source": "company site",
+   "type": "Full-time",
+   "entry": false,
+   "disciplines": [
+    "Other engineering"
+   ],
+   "near": false,
+   "aero_company": true,
+   "focus": [],
+   "fit": 2
+  },
   {
    "title": "Space Systems Flight Safety Engineer, Re-Entry Vehicles",
    "company": "Varda Space Industries",
@@ -1569,24 +4957,6 @@
     "Manufacturing & composites"
    ],
    "fit": 8
-  },
-  {
-   "title": "S&A Mechanical Intern",
-   "company": "Synopsys",
-   "location": "Canonsburg, PA",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20122",
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-20",
-   "source": "Simplify list",
-   "type": "Internship",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": false,
-   "focus": [],
-   "fit": 4
   },
   {
    "title": "Performance Engineering Summer Associate Intern",
@@ -7067,399 +10437,6 @@
    "aero_company": true,
    "focus": [],
    "fit": 2
-  },
-  {
-   "title": "Automation & Controls Engineer (Starship)",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8955154002?gh_jid=8955154002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Construction Foreman, Instrumentation & Controls",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8963086002?gh_jid=8963086002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Wind tunnel & experimental aero"
-   ],
-   "fit": 8
-  },
-  {
-   "title": "Construction Superintendent, Instrumentation & Controls",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8963074002?gh_jid=8963074002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Wind tunnel & experimental aero"
-   ],
-   "fit": 8
-  },
-  {
-   "title": "Flight Reliability Engineer, System Safety (Starship)",
-   "company": "SpaceX",
-   "location": "Hawthorne, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8961646002?gh_jid=8961646002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 4
-  },
-  {
-   "title": "Propulsion Engineer (Raptor Components)",
-   "company": "SpaceX",
-   "location": "Hawthorne, CA",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8961642002?gh_jid=8961642002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Propulsion"
-   ],
-   "fit": 7
-  },
-  {
-   "title": "Propulsion Engineer, Thermal & Fluid Analysis (Starship)",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8947790002?gh_jid=8947790002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Propulsion",
-    "CFD & analysis"
-   ],
-   "fit": 9
-  },
-  {
-   "title": "Regulatory Affairs Engineer (Starship)",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957654002?gh_jid=8957654002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 2
-  },
-  {
-   "title": "Thermal Engineer, Thermal & Fluid Analysis (Starship)",
-   "company": "SpaceX",
-   "location": "Starbase, TX",
-   "url": "https://boards.greenhouse.io/spacex/jobs/8950033002?gh_jid=8950033002",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Mechanical"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "CFD & analysis"
-   ],
-   "fit": 4
-  },
-  {
-   "title": "Test and Launch Operations Engineer I - Vehicle",
-   "company": "Rocket Lab",
-   "location": "Wallops Island, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8197832003",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": true,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test",
-    "Energy & robotics"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [
-    "Test engineering"
-   ],
-   "fit": 8
-  },
-  {
-   "title": "Mission Operations Engineer, Connected Warfare",
-   "company": "Anduril Industries",
-   "location": "Costa Mesa, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309873007?gh_jid=5309873007",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "Systems Engineer, Quality",
-   "company": "Anduril Industries",
-   "location": "Irvine, California, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "Systems Engineer, Space Imaging",
-   "company": "Anduril Industries",
-   "location": "Waltham, Massachusetts, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 7
-  },
-  {
-   "title": "Systems Engineer, Space Imaging",
-   "company": "Anduril Industries",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Aerospace",
-    "Systems & test"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 7
-  },
-  {
-   "title": "Mission Operations Engineer (Product)",
-   "company": "Saronic",
-   "location": "Galveston, TX",
-   "url": "https://jobs.ashbyhq.com/saronic/7d4461fa-0c32-45e5-8522-1e18ddd9135a",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "Mission Operations Engineer (Program)",
-   "company": "Saronic",
-   "location": "San Diego, CA",
-   "url": "https://jobs.ashbyhq.com/saronic/3e2a78e3-31a9-4a25-8aaa-00ca9b531927",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 5
-  },
-  {
-   "title": "Mission Operations Engineer (Platform)",
-   "company": "Saronic",
-   "location": "Virginia Beach, VA",
-   "url": "https://jobs.ashbyhq.com/saronic/0941a5b4-5d32-4c96-8e9e-c879e0b9a114",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [
-    "Conceptual design & systems"
-   ],
-   "fit": 6
-  },
-  {
-   "title": "Solutions Engineer, Federal \u2013 Department of Homeland Security",
-   "company": "Skydio",
-   "location": "US Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/60a46f73-4cde-4a78-b39e-650c31b3ff57",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "Solutions Engineer, Federal \u2013 Department of State, Canada and Latin America",
-   "company": "Skydio",
-   "location": "US Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "Solutions Engineer, Federal \u2013 U.S. Air Force",
-   "company": "Skydio",
-   "location": "US Remote",
-   "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "company site",
-   "type": "Full-time",
-   "entry": false,
-   "disciplines": [
-    "Other engineering"
-   ],
-   "near": true,
-   "aero_company": true,
-   "focus": [],
-   "fit": 3
-  },
-  {
-   "title": "Robotics Audio DSP Engineer Intern",
-   "company": "Tesla",
-   "location": "Palo Alto, CA",
-   "url": "https://www.tesla.com/careers/search/job/291227",
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-20",
-   "source": "Simplify list",
-   "type": "Internship",
-   "entry": false,
-   "disciplines": [
-    "Energy & robotics"
-   ],
-   "near": false,
-   "aero_company": true,
-   "focus": [],
-   "fit": 6
   }
  ]
 }
